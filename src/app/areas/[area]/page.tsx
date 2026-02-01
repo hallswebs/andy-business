@@ -260,10 +260,10 @@ export default async function AreaPage({ params }: Props) {
               Get a Free Quote
             </Link>
             <a
-              href="tel:01234567890"
+              href="tel:07760534801"
               className="px-10 py-4 border-2 border-white/30 text-white hover:bg-white/10 font-semibold rounded-full transition-all duration-300 text-lg"
             >
-              Call: 01234 567 890
+              Call: 07760 534801
             </a>
           </div>
         </div>

@@ -7,14 +7,23 @@ const contactInfo = [
   {
     icon: "📞",
     title: "Phone",
-    details: "01234 567 890",
+    details: "07760 534801",
     subtext: "Mon-Fri 8am-6pm, Sat 9am-4pm",
+    href: "tel:07760534801",
   },
   {
     icon: "✉️",
     title: "Email",
-    details: "info@hallslandscapeconstruction.co.uk",
+    details: "hallslandscape@icloud.com",
     subtext: "We reply within 24 hours",
+    href: "mailto:hallslandscape@icloud.com",
+  },
+  {
+    icon: "💬",
+    title: "WhatsApp",
+    details: "Message us on WhatsApp",
+    subtext: "Quick responses",
+    href: "https://wa.me/447557996465",
   },
   {
     icon: "📍",
@@ -196,16 +205,34 @@ export default function ContactPage() {
               </p>
 
               <div className="space-y-6 mb-12">
-                {contactInfo.map((item) => (
-                  <div key={item.title} className="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl">
-                    <div className="text-3xl">{item.icon}</div>
-                    <div>
-                      <h3 className="font-semibold text-gray-900">{item.title}</h3>
-                      <p className="text-amber-600 font-medium text-lg">{item.details}</p>
-                      <p className="text-gray-500 text-sm">{item.subtext}</p>
+                {contactInfo.map((item) => {
+                  const content = (
+                    <>
+                      <div className="text-3xl">{item.icon}</div>
+                      <div>
+                        <h3 className="font-semibold text-gray-900">{item.title}</h3>
+                        <p className="text-amber-600 font-medium text-lg">{item.details}</p>
+                        <p className="text-gray-500 text-sm">{item.subtext}</p>
+                      </div>
+                    </>
+                  );
+                  
+                  return item.href ? (
+                    <a
+                      key={item.title}
+                      href={item.href}
+                      target={item.href.startsWith("http") ? "_blank" : undefined}
+                      rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                      className="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl hover:bg-amber-50 transition-colors group"
+                    >
+                      {content}
+                    </a>
+                  ) : (
+                    <div key={item.title} className="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl">
+                      {content}
                     </div>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
 
               {/* Map Placeholder */}
