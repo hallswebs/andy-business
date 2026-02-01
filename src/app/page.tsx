@@ -64,13 +64,23 @@ export default function Home() {
         
         {/* Hero Content */}
         <div className="relative z-10 text-center px-6 max-w-5xl mx-auto py-12">
-          <p className="text-amber-400 text-base md:text-xl font-medium tracking-widest uppercase mb-4">
-            Resin Driveway Specialists
-          </p>
-          <h1 className="text-3xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            Stunning Resin Driveways
+          {/* Logo as Main Title */}
+          <div className="mb-6">
+            <Image
+              src="/Images/logo.jpg"
+              alt="Halls Landscape Construction"
+              width={180}
+              height={180}
+              className="mx-auto rounded-full border-4 border-amber-500 shadow-2xl md:w-[220px] md:h-[220px]"
+            />
+          </div>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 leading-tight">
+            Halls Landscape Construction
           </h1>
-          <p className="text-lg md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-amber-400 text-lg md:text-2xl font-medium tracking-wide mb-6">
+            Resin Bound Specialists & All Aspects of Landscaping
+          </p>
+          <p className="text-base md:text-xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
             Premium resin-bound driveways and landscaping for discerning homeowners across Windsor, Ascot, and the surrounding areas.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
