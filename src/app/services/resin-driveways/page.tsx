@@ -1,0 +1,175 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Resin Driveways Windsor | Premium Resin Bound Surfacing",
+  description: "Transform your driveway with our premium resin-bound surfacing. Durable, low-maintenance, and stunning. Serving Windsor, Ascot, and surrounding areas.",
+};
+
+const benefits = [
+  {
+    title: "Stunning Aesthetics",
+    description: "Choose from over 50 colour combinations to create a driveway that perfectly complements your property.",
+  },
+  {
+    title: "Extremely Durable",
+    description: "UV stable and resistant to cracking, our resin driveways are built to last 25+ years with minimal maintenance.",
+  },
+  {
+    title: "Permeable Surface",
+    description: "SUDS compliant permeable surfacing allows water to drain naturally, eliminating puddles and reducing flood risk.",
+  },
+  {
+    title: "Low Maintenance",
+    description: "No weeding, no re-sealing, no hassle. Just an occasional pressure wash to keep it looking pristine.",
+  },
+  {
+    title: "Quick Installation",
+    description: "Most driveways are completed in just 2-3 days with minimal disruption to your daily routine.",
+  },
+  {
+    title: "10 Year Guarantee",
+    description: "We stand behind our work with a comprehensive 10-year guarantee on all resin installations.",
+  },
+];
+
+const process = [
+  {
+    step: 1,
+    title: "Free Consultation",
+    description: "We visit your property to assess the existing surface, discuss your vision, and provide a detailed quote.",
+  },
+  {
+    step: 2,
+    title: "Surface Preparation",
+    description: "We prepare the base, ensuring proper drainage and a solid foundation for the resin application.",
+  },
+  {
+    step: 3,
+    title: "Resin Application",
+    description: "Our skilled team hand-trowels the resin-bound aggregate to create a seamless, beautiful finish.",
+  },
+  {
+    step: 4,
+    title: "Final Inspection",
+    description: "We conduct a thorough inspection and walkthrough to ensure you're completely satisfied with the result.",
+  },
+];
+
+export default function ResinDrivewaysPage() {
+  return (
+    <div className="min-h-screen bg-white pt-20">
+      {/* Hero Section */}
+      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">Our Services</p>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+            Resin Driveways & Surfacing
+          </h1>
+          <p className="text-xl text-gray-300 leading-relaxed mb-8">
+            Create a stunning first impression with our premium resin-bound driveways. Durable, beautiful, and built to last.
+          </p>
+          <Link
+            href="/contact"
+            className="inline-block px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+          >
+            Get a Free Quote
+          </Link>
+        </div>
+      </section>
+
+      {/* Intro Section */}
+      <section className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+                The Modern Alternative to Traditional Driveways
+              </h2>
+              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+                <p>
+                  Resin-bound driveways have become the premier choice for homeowners seeking a perfect blend of beauty and practicality. Unlike traditional surfaces, resin creates a smooth, seamless finish that resists weeds, withstands heavy use, and looks stunning for decades.
+                </p>
+                <p>
+                  At Andy&apos;s Landscaping, we use only the highest quality UV-stable resins and natural aggregates to ensure your driveway retains its colour and integrity for years to come. Whether you prefer classic golden tones or contemporary greys, we&apos;ll help you find the perfect combination.
+                </p>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="aspect-[4/3] bg-gradient-to-br from-amber-700 to-amber-900 rounded-2xl flex items-center justify-center">
+                <p className="text-amber-300 text-lg">[Resin Driveway Image]</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="py-24 px-6 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Why Choose Resin</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">Benefits of Resin Driveways</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {benefits.map((benefit) => (
+              <div key={benefit.title} className="bg-white p-8 rounded-2xl shadow-sm">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{benefit.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Process Section */}
+      <section className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Our Process</p>
+            <h2 className="text-4xl font-bold text-gray-900 mb-6">How It Works</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {process.map((item) => (
+              <div key={item.step} className="text-center">
+                <div className="w-16 h-16 bg-emerald-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+                  {item.step}
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">{item.title}</h3>
+                <p className="text-gray-600 leading-relaxed">{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-24 px-6 bg-gradient-to-br from-gray-900 to-emerald-900">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
+            Ready for Your New Driveway?
+          </h2>
+          <p className="text-xl text-gray-300 mb-10">
+            Contact us today for a free site visit and detailed quote.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link
+              href="/contact"
+              className="px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            >
+              Book a Site Visit
+            </Link>
+            <Link
+              href="/portfolio"
+              className="px-10 py-4 border-2 border-white/30 text-white hover:bg-white/10 font-semibold rounded-full transition-all duration-300 text-lg"
+            >
+              View Our Work
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
