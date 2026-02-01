@@ -3,8 +3,8 @@ import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resin Driveways Windsor | Premium Resin Bound Surfacing",
-  description: "Transform your driveway with our premium resin-bound surfacing. Durable, low-maintenance, and stunning. Serving Windsor, Ascot, and surrounding areas.",
+  title: "Resin Driveways Windsor | Vuba Approved Installers | Resin Bound Surfacing",
+  description: "Approved Vuba resin installers in Windsor. Premium resin-bound driveways with UV stable aggregates, SuDS compliant & 15+ year lifespan. Free quotes.",
 };
 
 const benefits = [
@@ -63,12 +63,14 @@ export default function ResinDrivewaysPage() {
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Our Services</p>
+          <div className="inline-block px-4 py-2 bg-amber-500/20 border border-amber-500/50 rounded-full mb-6">
+            <span className="text-amber-400 font-semibold text-sm">✓ Approved Vuba Resin Installers</span>
+          </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Resin Driveways & Surfacing
+            Resin Bound Driveways
           </h1>
           <p className="text-xl text-gray-300 leading-relaxed mb-8">
-            Create a stunning first impression with our premium resin-bound driveways. Durable, beautiful, and built to last.
+            As approved Vuba installers, we use only the highest quality UV-stable resin systems to create stunning, long-lasting driveways.
           </p>
           <Link
             href="/contact"
@@ -85,14 +87,17 @@ export default function ResinDrivewaysPage() {
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
               <h2 className="text-4xl font-bold text-gray-900 mb-6">
-                The Modern Alternative to Traditional Driveways
+                What is Resin Bound Paving?
               </h2>
               <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
                 <p>
-                  Resin-bound driveways have become the premier choice for homeowners seeking a perfect blend of beauty and practicality. Unlike traditional surfaces, resin creates a smooth, seamless finish that resists weeds, withstands heavy use, and looks stunning for decades.
+                  Resin bound paving is a mixture of natural aggregate stones and clear UV-stable resin, hand-trowelled onto a prepared base to create a smooth, durable, and permeable surface. Unlike resin bonded (where stones sit on top of resin), resin bound fully encapsulates each stone, creating a strong, flexible, and incredibly long-lasting finish.
                 </p>
                 <p>
-                  At Halls Landscape Construction, we use only the highest quality UV-stable resins and natural aggregates to ensure your driveway retains its colour and integrity for years to come. Whether you prefer classic golden tones or contemporary greys, we&apos;ll help you find the perfect combination.
+                  As <strong>approved Vuba resin installers</strong>, we exclusively use Vuba&apos;s premium UVR resin system – renowned across the industry for its exceptional UV stability, colour retention, and durability. Vuba resin won&apos;t yellow, crack, or degrade like inferior products.
+                </p>
+                <p>
+                  The result? A beautiful, weed-resistant surface that allows rainwater to drain naturally (SuDS compliant), eliminating puddles and reducing flood risk to your property.
                 </p>
               </div>
             </div>
@@ -100,11 +105,78 @@ export default function ResinDrivewaysPage() {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden relative">
                 <Image
                   src="/Images/IMG_5305.jpeg"
-                  alt="Premium resin driveway installation"
+                  alt="Premium Vuba resin driveway installation"
                   fill
                   className="object-cover"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                 />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Vuba Section */}
+      <section className="py-24 px-6 bg-black">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Why Vuba?</p>
+              <h2 className="text-4xl font-bold text-white mb-6">
+                Premium Vuba Resin Systems
+              </h2>
+              <div className="space-y-4 text-gray-300 leading-relaxed text-lg">
+                <p>
+                  Vuba is one of the UK&apos;s leading manufacturers of resin bound surfacing systems. Their products are trusted by professionals nationwide for their superior quality and performance.
+                </p>
+                <ul className="space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">UV Stable Formula</strong> – Won&apos;t yellow or fade, even in direct sunlight</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">BBA Certified</strong> – Independently tested and approved for quality</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">15+ Year Lifespan</strong> – Exceptional durability with minimal maintenance</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">50+ Colour Options</strong> – From natural stone to contemporary blends</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">Fully Permeable</strong> – SuDS compliant, no planning permission required</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="text-amber-400 mt-1">✓</span>
+                    <span><strong className="text-white">Weed & Frost Resistant</strong> – Low maintenance, year-round performance</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div className="bg-zinc-900 p-8 rounded-2xl border border-zinc-800">
+              <div className="text-center mb-8">
+                <div className="inline-block px-6 py-3 bg-amber-500 rounded-full mb-4">
+                  <span className="text-black font-bold">Approved Installer</span>
+                </div>
+                <h3 className="text-2xl font-bold text-white">Vuba Resin Products</h3>
+              </div>
+              <div className="space-y-4">
+                <div className="p-4 bg-black/50 rounded-xl">
+                  <h4 className="text-white font-semibold mb-1">UVR Resin System</h4>
+                  <p className="text-gray-400 text-sm">Premium UV-stable resin for maximum colour retention and durability.</p>
+                </div>
+                <div className="p-4 bg-black/50 rounded-xl">
+                  <h4 className="text-white font-semibold mb-1">Natural Aggregates</h4>
+                  <p className="text-gray-400 text-sm">Kiln-dried natural stones available in 50+ stunning colour blends.</p>
+                </div>
+                <div className="p-4 bg-black/50 rounded-xl">
+                  <h4 className="text-white font-semibold mb-1">Complete System</h4>
+                  <p className="text-gray-400 text-sm">Primers, edging, and accessories for a professional finish.</p>
+                </div>
               </div>
             </div>
           </div>

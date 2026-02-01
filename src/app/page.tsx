@@ -109,15 +109,15 @@ export default function Home() {
           </div>
           
           {/* Trust Badges */}
-          <div className="mt-12 flex flex-wrap justify-center gap-8 items-center">
+          <div className="mt-12 flex flex-wrap justify-center gap-6 items-center">
             <div className="flex items-center gap-2 text-white/80">
               <span className="text-yellow-400 text-2xl">★★★★★</span>
               <span>5.0 on Google</span>
             </div>
             <div className="text-white/60">|</div>
-            <div className="text-white/80">✓ Checkatrade Approved</div>
+            <div className="text-amber-400 font-semibold">✓ Approved Vuba Installers</div>
             <div className="text-white/60">|</div>
-            <div className="text-white/80">✓ Marshalls Register</div>
+            <div className="text-white/80">✓ Checkatrade Approved</div>
           </div>
         </div>
 
