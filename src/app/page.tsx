@@ -58,25 +58,25 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 md:pt-0">
         <div className="absolute inset-0 bg-gradient-to-br from-black via-zinc-900 to-black"></div>
         <div className="absolute inset-0 bg-black/40"></div>
         
         {/* Hero Content */}
-        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
-          <p className="text-amber-400 text-lg md:text-xl font-medium tracking-widest uppercase mb-4">
+        <div className="relative z-10 text-center px-6 max-w-5xl mx-auto py-12">
+          <p className="text-amber-400 text-base md:text-xl font-medium tracking-widest uppercase mb-4">
             Resin Driveway Specialists
           </p>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+          <h1 className="text-3xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
             Stunning Resin Driveways
           </h1>
-          <p className="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto leading-relaxed">
             Premium resin-bound driveways and landscaping for discerning homeowners across Windsor, Ascot, and the surrounding areas.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+              className="px-8 md:px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-base md:text-lg"
             >
               Get a Free Quote
             </Link>
