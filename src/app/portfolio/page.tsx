@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Portfolio | Andy's Landscaping Windsor",
+  title: "Portfolio | Halls Landscape Construction Windsor",
   description: "Browse our portfolio of stunning landscaping transformations, resin driveways, and outdoor projects across Windsor, Ascot, and the surrounding areas.",
 };
 

@@ -13,7 +13,7 @@ const contactInfo = [
   {
     icon: "✉️",
     title: "Email",
-    details: "info@andyslandscaping.co.uk",
+    details: "info@hallslandscapeconstruction.co.uk",
     subtext: "We reply within 24 hours",
   },
   {

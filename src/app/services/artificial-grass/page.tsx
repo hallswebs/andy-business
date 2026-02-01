@@ -108,7 +108,7 @@ export default function ArtificialGrassPage() {
                   Modern artificial grass is a far cry from the plastic pitches of old. Today&apos;s premium products are virtually indistinguishable from real grass, with natural colour variations, realistic textures, and a soft feel underfoot.
                 </p>
                 <p>
-                  At Andy&apos;s Landscaping, we use only the highest quality artificial grass from leading manufacturers. Combined with our expert installation methods, we deliver lawns that look stunning and last for years.
+                  At Halls Landscape Construction, we use only the highest quality artificial grass from leading manufacturers. Combined with our expert installation methods, we deliver lawns that look stunning and last for years.
                 </p>
                 <p>
                   Whether you&apos;re tired of mowing, battling with shady conditions, or simply want a low-maintenance solution, artificial grass could be the perfect choice for your garden.

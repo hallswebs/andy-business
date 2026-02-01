@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Areas We Cover | Andy's Landscaping Windsor",
-  description: "Andy's Landscaping serves Windsor, Ascot, Sunningdale, Virginia Water, Eton, Bray, and surrounding affluent areas. Premium landscaping services near you.",
+  title: "Areas We Cover | Halls Landscape Construction Windsor",
+  description: "Halls Landscape Construction serves Windsor, Ascot, Sunningdale, Virginia Water, Eton, Bray, and surrounding affluent areas. Premium landscaping services near you.",
 };
 
 const areas = [

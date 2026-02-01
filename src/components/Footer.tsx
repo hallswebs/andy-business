@@ -20,7 +20,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <Link href="/" className="text-2xl font-bold">
-              Andy&apos;s<span className="text-amber-400">Landscaping</span>
+              Halls<span className="text-amber-400"> Landscape Construction</span>
             </Link>
             <p className="mt-4 text-gray-400 leading-relaxed">
               Premium landscaping and outdoor transformation services for discerning homeowners across Windsor and the surrounding areas.
@@ -92,7 +92,7 @@ export default function Footer() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
                 <div>
-                  <p className="text-white font-medium">info@andyslandscaping.co.uk</p>
+                  <p className="text-white font-medium">info@hallslandscapeconstruction.co.uk</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
@@ -112,7 +112,7 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-gray-500 text-sm">
-            © {new Date().getFullYear()} Andy&apos;s Landscaping. All rights reserved.
+            © {new Date().getFullYear()} Halls Landscape Construction. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-gray-500">
             <Link href="/privacy" className="hover:text-gray-300 transition-colors">Privacy Policy</Link>

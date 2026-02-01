@@ -26,7 +26,7 @@ const areaData: Record<string, {
     characteristics: "Windsor properties range from period townhouses with compact but characterful gardens to substantial family homes with extensive grounds. The proximity to Windsor Great Park means many residents have high expectations for their outdoor spaces—and we're here to deliver.",
     services: ["Resin driveways for period properties", "Traditional and contemporary garden design", "Premium fencing and boundary solutions", "Artificial lawns for busy families"],
     testimonial: {
-      text: "Andy's team transformed our tired garden into a stunning outdoor space. Their attention to detail and understanding of what works in Windsor was impressive.",
+      text: "The Halls team transformed our tired garden into a stunning outdoor space. Their attention to detail and understanding of what works in Windsor was impressive.",
       name: "The Hendersons, Windsor"
     }
   },
@@ -38,7 +38,7 @@ const areaData: Record<string, {
     characteristics: "Ascot properties often feature extensive grounds, mature trees, and a need for landscaping that balances elegance with practicality. Many clients come to us seeking to upgrade tired driveways with resin surfaces or to completely reimagine their gardens for modern family living.",
     services: ["Large estate landscaping", "Sweeping resin driveways", "Premium composite decking", "Comprehensive garden redesigns"],
     testimonial: {
-      text: "We needed a team who could handle our substantial garden project with professionalism. Andy's Landscaping exceeded our expectations in every way.",
+      text: "We needed a team who could handle our substantial garden project with professionalism. Halls Landscape Construction exceeded our expectations in every way.",
       name: "Richard H., Ascot"
     }
   },

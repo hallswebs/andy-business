@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Fencing & Decking Windsor | Premium Timber & Composite",
-  description: "Expert fencing and decking installation using premium timber and composite materials. Transform your outdoor space with Andy's Landscaping.",
+  description: "Expert fencing and decking installation using premium timber and composite materials. Transform your outdoor space with Halls Landscape Construction.",
 };
 
 const fencingOptions = [

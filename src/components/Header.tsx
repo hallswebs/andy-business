@@ -20,7 +20,7 @@ export default function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-gray-900">
-            Andy&apos;s<span className="text-amber-500">Landscaping</span>
+            Halls<span className="text-amber-500"> Landscape Construction</span>
           </Link>
 
           {/* Desktop Navigation */}

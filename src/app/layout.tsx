@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Andy's Landscaping | Premium Landscaping Services Windsor",
+  title: "Halls Landscape Construction | Premium Landscaping Services Windsor",
   description: "Transform your outdoor space with our premium landscaping, resin driveways, fencing, decking, and artificial grass services. Serving Windsor, Ascot, Sunningdale and surrounding areas.",
 };
 

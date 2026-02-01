@@ -43,7 +43,7 @@ const reviews = [
   {
     name: "Catherine L.",
     location: "Sunningdale",
-    text: "We&apos;ve had multiple landscapers quote us, but none matched the vision and quality that Andy&apos;s team delivered. Worth every penny.",
+    text: "We&apos;ve had multiple landscapers quote us, but none matched the vision and quality that The Halls team delivered. Worth every penny.",
     rating: 5,
   },
 ];

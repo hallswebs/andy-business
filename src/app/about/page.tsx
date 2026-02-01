@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Andy's Landscaping Windsor",
-  description: "Learn about Andy's Landscaping - your trusted partner for premium landscaping, resin driveways, and outdoor transformations in Windsor and surrounding areas.",
+  title: "About Us | Halls Landscape Construction Windsor",
+  description: "Learn about Halls Landscape Construction - your trusted partner for premium landscaping, resin driveways, and outdoor transformations in Windsor and surrounding areas.",
 };
 
 const values = [
@@ -61,7 +61,7 @@ export default function AboutPage() {
               <h2 className="text-4xl font-bold text-gray-900 mb-6">Built on Passion, Driven by Excellence</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
                 <p>
-                  Andy&apos;s Landscaping began with a simple belief: that every home deserves an outdoor space that inspires. What started as a one-man operation has grown into a trusted team of skilled craftsmen, designers, and project managers.
+                  Halls Landscape Construction began with a simple belief: that every home deserves an outdoor space that inspires. What started as a one-man operation has grown into a trusted team of skilled craftsmen, designers, and project managers.
                 </p>
                 <p>
                   Over the years, we&apos;ve had the privilege of transforming hundreds of gardens, driveways, and outdoor spaces across some of the most prestigious properties in Windsor, Ascot, Virginia Water, and beyond.

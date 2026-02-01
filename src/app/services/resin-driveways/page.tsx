@@ -91,7 +91,7 @@ export default function ResinDrivewaysPage() {
                   Resin-bound driveways have become the premier choice for homeowners seeking a perfect blend of beauty and practicality. Unlike traditional surfaces, resin creates a smooth, seamless finish that resists weeds, withstands heavy use, and looks stunning for decades.
                 </p>
                 <p>
-                  At Andy&apos;s Landscaping, we use only the highest quality UV-stable resins and natural aggregates to ensure your driveway retains its colour and integrity for years to come. Whether you prefer classic golden tones or contemporary greys, we&apos;ll help you find the perfect combination.
+                  At Halls Landscape Construction, we use only the highest quality UV-stable resins and natural aggregates to ensure your driveway retains its colour and integrity for years to come. Whether you prefer classic golden tones or contemporary greys, we&apos;ll help you find the perfect combination.
                 </p>
               </div>
             </div>
