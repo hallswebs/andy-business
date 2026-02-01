@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -96,8 +97,14 @@ export default function ResinDrivewaysPage() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-gradient-to-br from-zinc-700 to-black rounded-2xl flex items-center justify-center">
-                <p className="text-amber-300 text-lg">[Resin Driveway Image]</p>
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden relative">
+                <Image
+                  src="/Images/IMG_5305.jpeg"
+                  alt="Premium resin driveway installation"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
               </div>
             </div>
           </div>

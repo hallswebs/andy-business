@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const services = [
   {
@@ -172,20 +173,30 @@ export default function Home() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            {[1, 2, 3].map((i) => (
-              <div key={i} className="relative aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl overflow-hidden group cursor-pointer">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center text-white p-6">
-                    <p className="text-amber-400 text-sm uppercase tracking-wider mb-2">
-                      {i === 1 ? "Resin Driveway" : i === 2 ? "Garden Landscaping" : "Artificial Lawn"}
-                    </p>
-                    <p className="text-xl font-semibold">
-                      {i === 1 ? "Virginia Water Estate" : i === 2 ? "Sunningdale Residence" : "Ascot Family Home"}
-                    </p>
-                  </div>
+            {[
+              { image: "/Images/IMG_2494.jpeg", category: "Resin Driveway", title: "Windsor Residence" },
+              { image: "/Images/IMG_3290.jpeg", category: "Resin Driveway", title: "Sunningdale Estate" },
+              { image: "/Images/IMG_4761.jpeg", category: "Resin Driveway", title: "Ascot Family Home" },
+            ].map((project, i) => (
+              <Link key={i} href="/portfolio" className="relative aspect-[4/3] rounded-2xl overflow-hidden group cursor-pointer">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <p className="text-amber-400 text-sm uppercase tracking-wider mb-2">
+                    {project.category}
+                  </p>
+                  <p className="text-xl font-semibold text-white">
+                    {project.title}
+                  </p>
                 </div>
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300"></div>
-              </div>
+              </Link>
             ))}
           </div>
 

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -13,6 +14,7 @@ const projects = [
     location: "Windsor",
     category: "Resin Driveways",
     description: "Stunning silver grey resin bound driveway with smooth finish. Replaced old tarmac for a modern, permeable surface.",
+    image: "/Images/IMG_2494.jpeg",
   },
   {
     id: 2,
@@ -20,6 +22,7 @@ const projects = [
     location: "Sunningdale",
     category: "Resin Driveways",
     description: "Warm toffee blend resin bound surface with charcoal block edging. A beautiful contrast that enhances kerb appeal.",
+    image: "/Images/IMG_3290.jpeg",
   },
   {
     id: 3,
@@ -27,6 +30,7 @@ const projects = [
     location: "Ascot",
     category: "Resin Driveways",
     description: "Complete front garden transformation with golden pea resin, integrated planting beds and new fencing.",
+    image: "/Images/IMG_4761.jpeg",
   },
   {
     id: 4,
@@ -34,6 +38,7 @@ const projects = [
     location: "Virginia Water",
     category: "Resin Driveways",
     description: "Premium charcoal resin driveway featuring decorative pattern border and matching pathways.",
+    image: "/Images/IMG_5305.jpeg",
   },
   {
     id: 5,
@@ -41,6 +46,7 @@ const projects = [
     location: "Eton",
     category: "Resin Driveways",
     description: "Natural stone effect resin bound surface complementing a period property. Seamless finish from gate to garage.",
+    image: "/Images/IMG_5454.jpeg",
   },
   {
     id: 6,
@@ -48,6 +54,7 @@ const projects = [
     location: "Bray",
     category: "Resin Driveways",
     description: "Expansive resin-bound driveway covering over 200m². Feature circle with contrasting colour for parking area.",
+    image: "/Images/IMG_6030.jpeg",
   },
   {
     id: 7,
@@ -55,6 +62,7 @@ const projects = [
     location: "Maidenhead",
     category: "Landscaping",
     description: "Modern garden design with resin pathways, composite decking and architectural planting.",
+    image: "/Images/IMG_6342.jpeg",
   },
   {
     id: 8,
@@ -62,6 +70,7 @@ const projects = [
     location: "Englefield Green",
     category: "Resin Driveways",
     description: "Rustic copper blend resin creating a warm, inviting entrance. UV stable for lasting colour.",
+    image: "/Images/IMG_7236.jpeg",
   },
   {
     id: 9,
@@ -69,6 +78,7 @@ const projects = [
     location: "Datchet",
     category: "Resin Driveways",
     description: "Matching resin patio and pathway installation creating a seamless flow from driveway to garden.",
+    image: "/Images/76c77a9f-0f5f-443c-aa66-78103c32ab4c.JPG",
   },
   {
     id: 10,
@@ -76,20 +86,15 @@ const projects = [
     location: "Windsor",
     category: "Resin Driveways",
     description: "Hard-wearing resin bound surface for commercial property. Anti-slip finish for safety.",
+    image: "/Images/789C7579-97AE-4BC1-862F-058DB01EC2CE.JPG",
   },
   {
     id: 11,
-    title: "Premium Composite Decking",
+    title: "Premium Driveway Transformation",
     location: "Sunningdale",
-    category: "Fencing & Decking",
-    description: "Multi-level composite deck with integrated lighting and glass balustrades.",
-  },
-  {
-    id: 12,
-    title: "Artificial Lawn Installation",
-    location: "Holyport",
-    category: "Artificial Grass",
-    description: "Premium artificial grass installation creating a year-round green lawn with zero maintenance.",
+    category: "Resin Driveways",
+    description: "Complete driveway renovation with premium resin bound surface and professional edging.",
+    image: "/Images/AFAAC907-5120-477E-A856-DD22ECB499F8.JPG",
   },
 ];
 
@@ -147,10 +152,14 @@ export default function PortfolioPage() {
                 key={project.id}
                 className="group cursor-pointer"
               >
-                <div className="relative aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl overflow-hidden mb-4">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <p className="text-amber-300 text-sm">[Before/After Image]</p>
-                  </div>
+                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden mb-4">
+                  <Image
+                    src={project.image}
+                    alt={project.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-110"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
                     <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity font-medium">
                       View Project →
@@ -224,19 +233,30 @@ export default function PortfolioPage() {
             </a>
           </div>
           
-          {/* Instagram Grid Placeholder - replace with embedded feed or actual images */}
+          {/* Instagram Grid with real images */}
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
-            {[1, 2, 3, 4, 5, 6].map((i) => (
+            {[
+              "/Images/IMG_2494.jpeg",
+              "/Images/IMG_3290.jpeg",
+              "/Images/IMG_4761.jpeg",
+              "/Images/IMG_5305.jpeg",
+              "/Images/IMG_5454.jpeg",
+              "/Images/IMG_6030.jpeg",
+            ].map((img, i) => (
               <a
                 key={i}
                 href="https://instagram.com/hallslandscapeconstruction"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="aspect-square bg-zinc-800 rounded-lg overflow-hidden group relative"
+                className="aspect-square rounded-lg overflow-hidden group relative"
               >
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <p className="text-amber-300/50 text-xs text-center px-2">[Instagram Photo {i}]</p>
-                </div>
+                <Image
+                  src={img}
+                  alt={`Resin driveway project ${i + 1}`}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                  sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 16vw"
+                />
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/50 transition-all duration-300 flex items-center justify-center">
                   <svg className="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63z"/>
