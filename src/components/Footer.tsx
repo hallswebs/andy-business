@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const services = [
   { name: "Resin Driveways", href: "/services/resin-driveways" },
@@ -19,8 +20,17 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
           <div>
-            <Link href="/" className="text-2xl font-bold">
-              Halls<span className="text-amber-400"> Landscape Construction</span>
+            <Link href="/" className="flex items-center gap-3">
+              <Image
+                src="/Images/logo.jpg"
+                alt="Halls Landscape Construction"
+                width={50}
+                height={50}
+                className="rounded-full"
+              />
+              <span className="text-xl font-bold">
+                Halls<span className="text-amber-400"> Landscape</span>
+              </span>
             </Link>
             <p className="mt-4 text-gray-400 leading-relaxed">
               Premium landscaping and outdoor transformation services for discerning homeowners across Windsor and the surrounding areas.

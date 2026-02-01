@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 const services = [
@@ -16,11 +17,20 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100">
-      <nav className="max-w-7xl mx-auto px-6 py-4">
+      <nav className="max-w-7xl mx-auto px-6 py-2">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="text-2xl font-bold text-gray-900">
-            Halls<span className="text-amber-500"> Landscape Construction</span>
+          <Link href="/" className="flex items-center gap-3">
+            <Image
+              src="/Images/logo.jpg"
+              alt="Halls Landscape Construction"
+              width={60}
+              height={60}
+              className="rounded-full"
+            />
+            <span className="text-xl font-bold text-gray-900 hidden sm:block">
+              Halls<span className="text-amber-500"> Landscape</span>
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
