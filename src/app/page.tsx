@@ -58,12 +58,12 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-black via-zinc-900 to-black"></div>
         <div className="absolute inset-0 bg-black/40"></div>
         
         {/* Hero Content */}
         <div className="relative z-10 text-center px-6 max-w-5xl mx-auto">
-          <p className="text-emerald-400 text-lg md:text-xl font-medium tracking-widest uppercase mb-4">
+          <p className="text-amber-400 text-lg md:text-xl font-medium tracking-widest uppercase mb-4">
             Premium Landscaping Services
           </p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
@@ -75,7 +75,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
             >
               Get a Free Quote
             </Link>
@@ -112,7 +112,7 @@ export default function Home() {
       <section className="py-24 px-6 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">What We Do</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">What We Do</p>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Services</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               From concept to completion, we deliver exceptional outdoor transformations that enhance your property&apos;s value and your lifestyle.
@@ -127,11 +127,11 @@ export default function Home() {
                 className="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100"
               >
                 <div className="text-5xl mb-6">{service.icon}</div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-emerald-600 transition-colors">
+                <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-amber-600 transition-colors">
                   {service.title}
                 </h3>
                 <p className="text-gray-600 leading-relaxed mb-4">{service.description}</p>
-                <span className="text-emerald-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                <span className="text-amber-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                   Learn More <span>→</span>
                 </span>
               </Link>
@@ -144,7 +144,7 @@ export default function Home() {
       <section className="py-24 px-6 bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Our Work</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Work</p>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Recent Transformations</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               See the stunning before and after results of our recent projects across Windsor and beyond.
@@ -153,10 +153,10 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-6">
             {[1, 2, 3].map((i) => (
-              <div key={i} className="relative aspect-[4/3] bg-gradient-to-br from-emerald-800 to-emerald-900 rounded-2xl overflow-hidden group cursor-pointer">
+              <div key={i} className="relative aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl overflow-hidden group cursor-pointer">
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="text-center text-white p-6">
-                    <p className="text-emerald-300 text-sm uppercase tracking-wider mb-2">
+                    <p className="text-amber-400 text-sm uppercase tracking-wider mb-2">
                       {i === 1 ? "Resin Driveway" : i === 2 ? "Garden Landscaping" : "Artificial Lawn"}
                     </p>
                     <p className="text-xl font-semibold">
@@ -181,10 +181,10 @@ export default function Home() {
       </section>
 
       {/* Reviews Section */}
-      <section className="py-24 px-6 bg-emerald-900">
+      <section className="py-24 px-6 bg-black">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-3">Testimonials</p>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Testimonials</p>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">What Our Clients Say</h2>
           </div>
 
@@ -195,7 +195,7 @@ export default function Home() {
                 <p className="text-white/90 text-lg leading-relaxed mb-6">&ldquo;{review.text}&rdquo;</p>
                 <div>
                   <p className="text-white font-semibold">{review.name}</p>
-                  <p className="text-emerald-400">{review.location}</p>
+                  <p className="text-amber-400">{review.location}</p>
                 </div>
               </div>
             ))}
@@ -218,7 +218,7 @@ export default function Home() {
       <section className="py-24 px-6 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Service Areas</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Service Areas</p>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Areas We Cover</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Proudly serving Windsor and the surrounding prestigious communities.
@@ -230,7 +230,7 @@ export default function Home() {
               <Link
                 key={area}
                 href={`/areas/${area.toLowerCase().replace(/ /g, "-")}`}
-                className="px-6 py-3 bg-white border border-gray-200 rounded-full hover:border-emerald-600 hover:text-emerald-600 transition-all duration-300 font-medium"
+                className="px-6 py-3 bg-white border border-gray-200 rounded-full hover:border-amber-500 hover:text-amber-600 transition-all duration-300 font-medium"
               >
                 {area}
               </Link>
@@ -240,7 +240,7 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-gray-900 to-emerald-900">
+      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Transform Your Outdoor Space?
@@ -251,7 +251,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
             >
               Book a Site Visit
             </Link>

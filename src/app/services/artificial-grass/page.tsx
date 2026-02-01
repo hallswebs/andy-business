@@ -77,9 +77,9 @@ export default function ArtificialGrassPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">Our Services</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Our Services</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Artificial Grass
           </h1>
@@ -88,7 +88,7 @@ export default function ArtificialGrassPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-block px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Get a Free Quote
           </Link>
@@ -116,8 +116,8 @@ export default function ArtificialGrassPage() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-gradient-to-br from-green-600 to-green-800 rounded-2xl flex items-center justify-center">
-                <p className="text-green-200 text-lg">[Artificial Lawn Image]</p>
+              <div className="aspect-[4/3] bg-gradient-to-br from-zinc-700 to-zinc-900 rounded-2xl flex items-center justify-center">
+                <p className="text-amber-200 text-lg">[Artificial Lawn Image]</p>
               </div>
             </div>
           </div>
@@ -128,7 +128,7 @@ export default function ArtificialGrassPage() {
       <section className="py-24 px-6 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Why Choose Artificial</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Why Choose Artificial</p>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Benefits of Artificial Grass</h2>
           </div>
 
@@ -147,7 +147,7 @@ export default function ArtificialGrassPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Our Range</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Range</p>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Premium Grass Options</h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               We offer a carefully curated selection of premium artificial grass to suit every need and budget.
@@ -157,13 +157,13 @@ export default function ArtificialGrassPage() {
           <div className="grid md:grid-cols-3 gap-8">
             {products.map((product) => (
               <div key={product.name} className="border border-gray-200 rounded-2xl overflow-hidden">
-                <div className="h-48 bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center">
-                  <p className="text-green-100">[{product.name} Sample]</p>
+                <div className="h-48 bg-gradient-to-br from-zinc-600 to-zinc-800 flex items-center justify-center">
+                  <p className="text-amber-100">[{product.name} Sample]</p>
                 </div>
                 <div className="p-6">
                   <div className="flex justify-between items-start mb-3">
                     <h3 className="text-xl font-bold text-gray-900">{product.name}</h3>
-                    <span className="text-sm bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full">{product.pile}</span>
+                    <span className="text-sm bg-amber-100 text-amber-700 px-3 py-1 rounded-full">{product.pile}</span>
                   </div>
                   <p className="text-gray-600 mb-4">{product.description}</p>
                   <p className="text-sm text-gray-500"><strong>Best for:</strong> {product.best}</p>
@@ -178,7 +178,7 @@ export default function ArtificialGrassPage() {
       <section className="py-24 px-6 bg-gray-50">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Applications</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Applications</p>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Perfect For</h2>
           </div>
 
@@ -194,7 +194,7 @@ export default function ArtificialGrassPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-gray-900 to-emerald-900">
+      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready for the Perfect Lawn?
@@ -205,7 +205,7 @@ export default function ArtificialGrassPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
             >
               Get a Free Quote
             </Link>

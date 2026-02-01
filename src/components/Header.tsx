@@ -20,21 +20,21 @@ export default function Header() {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-gray-900">
-            Andy&apos;s<span className="text-emerald-600">Landscaping</span>
+            Andy&apos;s<span className="text-amber-500">Landscaping</span>
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden lg:flex items-center gap-8">
-            <Link href="/" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+            <Link href="/" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
               Home
             </Link>
-            <Link href="/about" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+            <Link href="/about" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
               About Us
             </Link>
             
             {/* Services Dropdown */}
             <div className="relative group">
-              <button className="text-gray-700 hover:text-emerald-600 transition-colors font-medium flex items-center gap-1">
+              <button className="text-gray-700 hover:text-amber-600 transition-colors font-medium flex items-center gap-1">
                 Services
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -46,7 +46,7 @@ export default function Header() {
                     <Link
                       key={service.name}
                       href={service.href}
-                      className="block px-4 py-2 text-gray-700 hover:bg-emerald-50 hover:text-emerald-600 transition-colors"
+                      className="block px-4 py-2 text-gray-700 hover:bg-amber-50 hover:text-amber-600 transition-colors"
                     >
                       {service.name}
                     </Link>
@@ -55,13 +55,13 @@ export default function Header() {
               </div>
             </div>
 
-            <Link href="/portfolio" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+            <Link href="/portfolio" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
               Portfolio
             </Link>
-            <Link href="/areas" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+            <Link href="/areas" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
               Areas
             </Link>
-            <Link href="/contact" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+            <Link href="/contact" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
               Contact
             </Link>
           </div>
@@ -70,7 +70,7 @@ export default function Header() {
           <div className="hidden lg:block">
             <Link
               href="/contact"
-              className="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300"
+              className="px-6 py-3 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300"
             >
               Get a Quote
             </Link>
@@ -95,16 +95,16 @@ export default function Header() {
         {mobileMenuOpen && (
           <div className="lg:hidden mt-4 pb-4 border-t border-gray-100 pt-4">
             <div className="flex flex-col gap-4">
-              <Link href="/" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+              <Link href="/" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
                 Home
               </Link>
-              <Link href="/about" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+              <Link href="/about" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
                 About Us
               </Link>
               
               <button
                 onClick={() => setServicesOpen(!servicesOpen)}
-                className="text-gray-700 hover:text-emerald-600 transition-colors font-medium flex items-center gap-1 text-left"
+                className="text-gray-700 hover:text-amber-600 transition-colors font-medium flex items-center gap-1 text-left"
               >
                 Services
                 <svg className={`w-4 h-4 transition-transform ${servicesOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -118,7 +118,7 @@ export default function Header() {
                     <Link
                       key={service.name}
                       href={service.href}
-                      className="text-gray-600 hover:text-emerald-600 transition-colors"
+                      className="text-gray-600 hover:text-amber-600 transition-colors"
                     >
                       {service.name}
                     </Link>
@@ -126,19 +126,19 @@ export default function Header() {
                 </div>
               )}
 
-              <Link href="/portfolio" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+              <Link href="/portfolio" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
                 Portfolio
               </Link>
-              <Link href="/areas" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+              <Link href="/areas" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
                 Areas
               </Link>
-              <Link href="/contact" className="text-gray-700 hover:text-emerald-600 transition-colors font-medium">
+              <Link href="/contact" className="text-gray-700 hover:text-amber-600 transition-colors font-medium">
                 Contact
               </Link>
               
               <Link
                 href="/contact"
-                className="mt-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 text-center"
+                className="mt-2 px-6 py-3 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 text-center"
               >
                 Get a Quote
               </Link>

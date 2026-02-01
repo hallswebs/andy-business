@@ -73,9 +73,9 @@ export default function AreasPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">Service Areas</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Service Areas</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Areas We Cover
           </h1>
@@ -93,18 +93,18 @@ export default function AreasPage() {
               <Link
                 key={area.slug}
                 href={`/areas/${area.slug}`}
-                className="group p-8 bg-gray-50 rounded-2xl hover:bg-emerald-50 transition-all duration-300 border border-transparent hover:border-emerald-200"
+                className="group p-8 bg-gray-50 rounded-2xl hover:bg-amber-50 transition-all duration-300 border border-transparent hover:border-amber-200"
               >
                 <div className="flex justify-between items-start mb-4">
-                  <h2 className="text-2xl font-bold text-gray-900 group-hover:text-emerald-700 transition-colors">
+                  <h2 className="text-2xl font-bold text-gray-900 group-hover:text-amber-700 transition-colors">
                     {area.name}
                   </h2>
-                  <span className="text-xs bg-emerald-100 text-emerald-700 px-3 py-1 rounded-full">
+                  <span className="text-xs bg-amber-100 text-amber-700 px-3 py-1 rounded-full">
                     {area.highlight}
                   </span>
                 </div>
                 <p className="text-gray-600 leading-relaxed mb-4">{area.description}</p>
-                <span className="text-emerald-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                <span className="text-amber-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                   View services in {area.name.split(" ")[0]} <span>→</span>
                 </span>
               </Link>
@@ -124,7 +124,7 @@ export default function AreasPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-block px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Contact Us
           </Link>

@@ -78,9 +78,9 @@ export default function PortfolioPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">Our Work</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Our Work</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Portfolio
           </h1>
@@ -97,7 +97,7 @@ export default function PortfolioPage() {
             {categories.map((category) => (
               <button
                 key={category}
-                className="px-6 py-2 rounded-full border border-gray-200 hover:border-emerald-600 hover:text-emerald-600 transition-all duration-300 font-medium text-sm"
+                className="px-6 py-2 rounded-full border border-gray-200 hover:border-amber-500 hover:text-amber-600 transition-all duration-300 font-medium text-sm"
               >
                 {category}
               </button>
@@ -115,9 +115,9 @@ export default function PortfolioPage() {
                 key={project.id}
                 className="group cursor-pointer"
               >
-                <div className="relative aspect-[4/3] bg-gradient-to-br from-emerald-800 to-emerald-900 rounded-2xl overflow-hidden mb-4">
+                <div className="relative aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl overflow-hidden mb-4">
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <p className="text-emerald-300 text-sm">[Before/After Image]</p>
+                    <p className="text-amber-300 text-sm">[Before/After Image]</p>
                   </div>
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
                     <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity font-medium">
@@ -126,8 +126,8 @@ export default function PortfolioPage() {
                   </div>
                 </div>
                 <div>
-                  <p className="text-emerald-600 text-sm font-medium mb-1">{project.category}</p>
-                  <h3 className="text-xl font-bold text-gray-900 mb-1 group-hover:text-emerald-600 transition-colors">
+                  <p className="text-amber-600 text-sm font-medium mb-1">{project.category}</p>
+                  <h3 className="text-xl font-bold text-gray-900 mb-1 group-hover:text-amber-600 transition-colors">
                     {project.title}
                   </h3>
                   <p className="text-gray-500 text-sm mb-2">📍 {project.location}</p>
@@ -150,7 +150,7 @@ export default function PortfolioPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-block px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Get a Free Quote
           </Link>

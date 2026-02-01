@@ -44,9 +44,9 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">Contact Us</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Contact Us</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Let&apos;s Discuss Your Project
           </h1>
@@ -68,10 +68,10 @@ export default function ContactPage() {
               </p>
 
               {submitted ? (
-                <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 text-center">
+                <div className="bg-amber-50 border border-amber-200 rounded-2xl p-8 text-center">
                   <div className="text-5xl mb-4">✓</div>
-                  <h3 className="text-2xl font-bold text-emerald-800 mb-2">Thank You!</h3>
-                  <p className="text-emerald-700">
+                  <h3 className="text-2xl font-bold text-amber-800 mb-2">Thank You!</h3>
+                  <p className="text-amber-700">
                     We&apos;ve received your enquiry and will be in touch within 24 hours.
                   </p>
                 </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
                         type="text"
                         id="name"
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors"
                         placeholder="John Smith"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -100,7 +100,7 @@ export default function ContactPage() {
                         type="email"
                         id="email"
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors"
                         placeholder="john@example.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -117,7 +117,7 @@ export default function ContactPage() {
                         type="tel"
                         id="phone"
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors"
                         placeholder="07123 456 789"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -131,7 +131,7 @@ export default function ContactPage() {
                         type="text"
                         id="postcode"
                         required
-                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors"
                         placeholder="SL4 1AB"
                         value={formData.postcode}
                         onChange={(e) => setFormData({ ...formData, postcode: e.target.value })}
@@ -145,7 +145,7 @@ export default function ContactPage() {
                     </label>
                     <select
                       id="service"
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors"
                       value={formData.service}
                       onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                     >
@@ -167,7 +167,7 @@ export default function ContactPage() {
                       id="message"
                       required
                       rows={5}
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors resize-none"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 transition-colors resize-none"
                       placeholder="Please describe your project, including any specific requirements, timelines, or questions you may have..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -176,7 +176,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
-                    className="w-full px-8 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-[1.02] text-lg"
+                    className="w-full px-8 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-[1.02] text-lg"
                   >
                     Send Enquiry
                   </button>
@@ -201,7 +201,7 @@ export default function ContactPage() {
                     <div className="text-3xl">{item.icon}</div>
                     <div>
                       <h3 className="font-semibold text-gray-900">{item.title}</h3>
-                      <p className="text-emerald-600 font-medium text-lg">{item.details}</p>
+                      <p className="text-amber-600 font-medium text-lg">{item.details}</p>
                       <p className="text-gray-500 text-sm">{item.subtext}</p>
                     </div>
                   </div>

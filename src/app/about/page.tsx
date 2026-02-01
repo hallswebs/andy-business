@@ -40,9 +40,9 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-slate-900 via-emerald-900 to-slate-900">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-emerald-400 font-semibold tracking-widest uppercase mb-4">About Us</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">About Us</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Crafting Outdoor Excellence Since 2010
           </h1>
@@ -57,7 +57,7 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Our Story</p>
+              <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Story</p>
               <h2 className="text-4xl font-bold text-gray-900 mb-6">Built on Passion, Driven by Excellence</h2>
               <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
                 <p>
@@ -72,8 +72,8 @@ export default function AboutPage() {
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-gradient-to-br from-emerald-800 to-emerald-900 rounded-2xl flex items-center justify-center">
-                <p className="text-emerald-300 text-lg">[Team Photo Placeholder]</p>
+              <div className="aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl flex items-center justify-center">
+                <p className="text-amber-300 text-lg">[Team Photo Placeholder]</p>
               </div>
             </div>
           </div>
@@ -86,7 +86,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="text-5xl font-bold text-emerald-600 mb-2">{stat.number}</p>
+                <p className="text-5xl font-bold text-amber-600 mb-2">{stat.number}</p>
                 <p className="text-gray-600 font-medium">{stat.label}</p>
               </div>
             ))}
@@ -98,7 +98,7 @@ export default function AboutPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-3">Our Values</p>
+            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Values</p>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">What Sets Us Apart</h2>
           </div>
 
@@ -117,7 +117,7 @@ export default function AboutPage() {
       {/* Accreditations */}
       <section className="py-16 px-6 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-emerald-600 font-semibold tracking-widest uppercase mb-6">Trusted & Accredited</p>
+          <p className="text-amber-600 font-semibold tracking-widest uppercase mb-6">Trusted & Accredited</p>
           <div className="flex flex-wrap justify-center gap-12 items-center">
             <div className="text-gray-400 text-lg font-medium">✓ Checkatrade Approved</div>
             <div className="text-gray-400 text-lg font-medium">✓ Marshalls Register</div>
@@ -128,7 +128,7 @@ export default function AboutPage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-gray-900 to-emerald-900">
+      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Start Your Project?
@@ -138,7 +138,7 @@ export default function AboutPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-block px-10 py-4 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Get in Touch
           </Link>
