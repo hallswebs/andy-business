@@ -42,10 +42,10 @@ const projects = [
   },
   {
     id: 5,
-    title: "Premium Composite Decking",
+    title: "Premium Fencing Installation",
     location: "Eton",
-    category: "Fencing & Decking",
-    description: "Multi-level composite deck with integrated lighting, glass balustrades and premium cedar fencing.",
+    category: "Fencing",
+    description: "Contemporary slatted fencing with integrated lighting and premium cedar materials.",
     image: "/Images/IMG_5454.jpeg",
   },
   {
@@ -68,7 +68,7 @@ const projects = [
     id: 8,
     title: "Contemporary Fencing Project",
     location: "Englefield Green",
-    category: "Fencing & Decking",
+    category: "Fencing",
     description: "Bespoke slatted fencing with matching gates. Modern horizontal design for privacy and contemporary aesthetic.",
     image: "/Images/IMG_7236.jpeg",
   },
@@ -98,7 +98,7 @@ const projects = [
   },
 ];
 
-const categories = ["All", "Resin Driveways", "Landscaping", "Fencing & Decking", "Artificial Grass"];
+const categories = ["All", "Resin Driveways", "Landscaping", "Fencing", "Artificial Grass"];
 
 export default function PortfolioPage() {
   return (

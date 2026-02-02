@@ -7,7 +7,7 @@ import { useState } from "react";
 const services = [
   { name: "Resin Driveways", href: "/services/resin-driveways" },
   { name: "Landscaping", href: "/services/landscaping" },
-  { name: "Fencing & Decking", href: "/services/fencing-decking" },
+  { name: "Fencing", href: "/services/fencing" },
   { name: "Artificial Grass", href: "/services/artificial-grass" },
 ];
 

@@ -4,13 +4,12 @@ import Image from "next/image";
 const services = [
   { name: "Resin Driveways", href: "/services/resin-driveways" },
   { name: "Landscaping", href: "/services/landscaping" },
-  { name: "Fencing & Decking", href: "/services/fencing-decking" },
+  { name: "Fencing", href: "/services/fencing" },
   { name: "Artificial Grass", href: "/services/artificial-grass" },
 ];
 
 const areas = [
-  "Windsor", "Ascot", "Sunningdale", "Virginia Water", "Eton",
-  "Bray", "Englefield Green", "Datchet", "Holyport", "Maidenhead"
+  "London", "Surrey", "Berkshire", "Kent", "Essex", "Hertfordshire"
 ];
 
 export default function Footer() {
@@ -33,7 +32,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-gray-400 leading-relaxed">
-              Premium landscaping and outdoor transformation services for discerning homeowners across Windsor and the surrounding areas.
+              South England&apos;s leading resin driveway specialists. Serving London, Surrey, Berkshire, Kent, Essex & Hertfordshire.
             </p>
             <div className="mt-6 flex gap-4">
               <a href="https://instagram.com/hallslandscapeconstruction" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-amber-500 rounded-full flex items-center justify-center hover:bg-amber-400 transition-colors text-black">
@@ -69,7 +68,7 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-6">Areas We Cover</h3>
             <ul className="space-y-3">
-              {areas.slice(0, 5).map((area) => (
+              {areas.map((area) => (
                 <li key={area}>
                   <Link href={`/areas/${area.toLowerCase().replace(/ /g, "-")}`} className="text-gray-400 hover:text-amber-400 transition-colors">
                     {area}
@@ -78,7 +77,7 @@ export default function Footer() {
               ))}
               <li>
                 <Link href="/areas" className="text-amber-400 hover:text-amber-300 transition-colors">
-                  View all areas →
+                  View all 36+ areas →
                 </Link>
               </li>
             </ul>

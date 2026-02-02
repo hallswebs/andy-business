@@ -36,7 +36,7 @@ const areaData: Record<string, {
     description: "Expert landscaping services in Ascot. Specialists in large estate gardens and prestigious properties near the racecourse.",
     intro: "Ascot is synonymous with prestige and excellence—values we share in every project we undertake. The area's impressive estates and substantial properties demand landscaping that matches their grandeur, and our team has the experience and expertise to deliver.",
     characteristics: "Ascot properties often feature extensive grounds, mature trees, and a need for landscaping that balances elegance with practicality. Many clients come to us seeking to upgrade tired driveways with resin surfaces or to completely reimagine their gardens for modern family living.",
-    services: ["Large estate landscaping", "Sweeping resin driveways", "Premium composite decking", "Comprehensive garden redesigns"],
+    services: ["Large estate landscaping", "Sweeping resin driveways", "Premium fencing", "Comprehensive garden redesigns"],
     testimonial: {
       text: "We needed a team who could handle our substantial garden project with professionalism. Halls Landscape Construction exceeded our expectations in every way.",
       name: "Richard H., Ascot"
@@ -80,7 +80,7 @@ const areaData: Record<string, {
     description: "Riverside landscaping specialists in Bray. Expert garden design for Thames-side properties.",
     intro: "Bray's position on the Thames makes it one of the most sought-after villages in the area. Waterfront properties present unique landscaping challenges and opportunities, and our team has developed specialist expertise in maximising these stunning locations.",
     characteristics: "Riverside properties in Bray often feature flood-resilient garden requirements, river views to frame, and the need for outdoor spaces that take full advantage of the waterfront setting. We design gardens that celebrate the river while addressing practical considerations.",
-    services: ["Flood-resilient landscaping", "River view optimisation", "Waterside decking and terraces", "Elegant riverside gardens"],
+    services: ["Flood-resilient landscaping", "River view optimisation", "Waterside terraces", "Elegant riverside gardens"],
   },
   "englefield-green": {
     name: "Englefield Green",
@@ -149,7 +149,7 @@ export default async function AreaPage({ params }: Props) {
   const services = [
     { name: "Resin Driveways", href: "/services/resin-driveways" },
     { name: "Landscaping", href: "/services/landscaping" },
-    { name: "Fencing & Decking", href: "/services/fencing-decking" },
+    { name: "Fencing", href: "/services/fencing" },
     { name: "Artificial Grass", href: "/services/artificial-grass" },
   ];
 

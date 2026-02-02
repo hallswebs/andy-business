@@ -1,10 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import ResinEstimateCalculator from "@/components/ResinEstimateCalculator";
 
 export const metadata: Metadata = {
-  title: "Resin Driveways Windsor | Vuba Approved Installers | Resin Bound Surfacing",
-  description: "Approved Vuba resin installers in Windsor. Premium resin-bound driveways with UV stable aggregates, SuDS compliant & 15+ year lifespan. Free quotes.",
+  title: "Resin Driveways London | Vuba Approved Installers | South England Specialists",
+  description: "South England's premier resin driveway specialists. Approved Vuba installers serving London, Surrey, Berkshire, Kent, Essex & Hertfordshire. UV stable, SuDS compliant, 10-year guarantee. Free quotes.",
 };
 
 const benefits = [
@@ -64,13 +65,16 @@ export default function ResinDrivewaysPage() {
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-block px-4 py-2 bg-amber-500/20 border border-amber-500/50 rounded-full mb-6">
-            <span className="text-amber-400 font-semibold text-sm">✓ Approved Vuba Resin Installers</span>
+            <span className="text-amber-400 font-semibold text-sm">✓ South England&apos;s Leading Resin Specialists</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Resin Bound Driveways
           </h1>
-          <p className="text-xl text-gray-300 leading-relaxed mb-8">
-            As approved Vuba installers, we use only the highest quality UV-stable resin systems to create stunning, long-lasting driveways.
+          <p className="text-xl text-gray-300 leading-relaxed mb-4">
+            As approved Vuba installers, we use only the highest quality UV-stable resin systems to create stunning, long-lasting driveways across London and the South of England.
+          </p>
+          <p className="text-amber-400 font-medium mb-8">
+            Serving London • Surrey • Berkshire • Kent • Essex • Hertfordshire
           </p>
           <Link
             href="/contact"
@@ -201,6 +205,9 @@ export default function ResinDrivewaysPage() {
           </div>
         </div>
       </section>
+
+      {/* Estimate Calculator Section */}
+      <ResinEstimateCalculator />
 
       {/* Process Section */}
       <section className="py-24 px-6">

@@ -3,6 +3,7 @@ import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ResinEstimateBubble from "@/components/ResinEstimateBubble";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -17,8 +18,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Halls Landscape Construction | Premium Landscaping Services Windsor",
-  description: "Transform your outdoor space with our premium landscaping, resin driveways, fencing, decking, and artificial grass services. Serving Windsor, Ascot, Sunningdale and surrounding areas.",
+  title: "Resin Driveways London & South England | Halls Landscape Construction",
+  description: "South England's leading resin driveway specialists. Premium resin-bound driveways, landscaping, fencing & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes.",
   icons: {
     icon: "/Images/logo.jpg",
     apple: "/Images/logo.jpg",
@@ -38,6 +39,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <ResinEstimateBubble />
       </body>
     </html>
   );

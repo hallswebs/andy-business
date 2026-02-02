@@ -161,7 +161,7 @@ export default function ContactPage() {
                       <option value="">Select a service...</option>
                       <option value="resin-driveways">Resin Driveways & Surfacing</option>
                       <option value="landscaping">Landscaping</option>
-                      <option value="fencing-decking">Fencing & Decking</option>
+                      <option value="fencing">Fencing</option>
                       <option value="artificial-grass">Artificial Grass</option>
                       <option value="multiple">Multiple Services</option>
                       <option value="other">Other</option>
