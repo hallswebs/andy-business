@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import HeroWithCalculator from "@/components/HeroWithCalculator";
+import DriveAnalyzer from "@/components/DriveAnalyzer";
 
 const services = [
   {
@@ -61,6 +62,9 @@ export default function Home() {
     <div className="min-h-screen bg-white">
       {/* Hero Section with Quote Calculator */}
       <HeroWithCalculator />
+
+      {/* AI Driveway Analyzer */}
+      <DriveAnalyzer />
 
       {/* Services Section */}
       <section className="py-24 px-6 bg-gray-50">
