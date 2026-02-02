@@ -78,14 +78,14 @@ export default function Home() {
               <Link
                 key={service.title}
                 href={service.href}
-                className="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100"
+                className="group bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col h-full"
               >
                 <div className="text-5xl mb-6">{service.icon}</div>
                 <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-amber-600 transition-colors">
                   {service.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed mb-4">{service.description}</p>
-                <span className="text-amber-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                <p className="text-gray-600 leading-relaxed mb-4 flex-grow">{service.description}</p>
+                <span className="text-amber-600 font-semibold inline-flex items-center gap-2 group-hover:gap-3 transition-all mt-auto">
                   Learn More <span>→</span>
                 </span>
               </Link>
