@@ -129,7 +129,6 @@ export default function DriveAnalyzer() {
                       ref={fileInputRef}
                       type="file"
                       accept="image/*"
-                      capture="environment"
                       onChange={handleImageUpload}
                       className="hidden"
                     />
