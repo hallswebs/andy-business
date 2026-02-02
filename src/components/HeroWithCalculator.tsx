@@ -51,15 +51,28 @@ export default function HeroWithCalculator() {
           
           {/* Left Side - Branding & Info */}
           <div className="text-center lg:text-left">
-            <div className="flex justify-center lg:justify-start mb-8">
+            <div className="flex justify-center lg:justify-start mb-6">
               <Image
                 src="/Images/logo.jpg"
                 alt="Halls Landscape Construction"
-                width={220}
-                height={220}
+                width={280}
+                height={280}
                 className="shadow-2xl"
               />
             </div>
+            
+            {/* Featured Project Image */}
+            <div className="mb-8 rounded-2xl overflow-hidden shadow-2xl">
+              <Image
+                src="/Images/resin%20drive%20gerrards%20x.jpg"
+                alt="Resin Driveway Gerrards Cross"
+                width={600}
+                height={400}
+                className="w-full h-auto object-cover"
+                priority
+              />
+            </div>
+            
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
               Halls Landscape Construction
             </h1>
