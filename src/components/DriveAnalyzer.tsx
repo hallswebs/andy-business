@@ -103,25 +103,25 @@ export default function DriveAnalyzer() {
           </p>
         </div>
 
-        <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+        <div className="bg-white rounded-3xl shadow-2xl p-6 md:p-12">
           {!analysis ? (
             <>
               {/* Upload Area */}
-              <div className="mb-8">
+              <div className="mb-6">
                 {!image ? (
                   <label className="block cursor-pointer">
-                    <div className="border-3 border-dashed border-gray-300 rounded-2xl p-12 text-center hover:border-amber-500 transition-colors bg-gray-50">
-                      <div className="text-6xl mb-4">📸</div>
-                      <h3 className="text-xl font-bold text-gray-900 mb-2">
+                    <div className="border-2 border-dashed border-gray-300 rounded-2xl p-8 md:p-12 text-center hover:border-amber-500 active:border-amber-500 transition-colors bg-gray-50">
+                      <div className="text-5xl md:text-6xl mb-4">📸</div>
+                      <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-2">
                         Upload Your Driveway Photo
                       </h3>
-                      <p className="text-gray-600 mb-4">
-                        Take a clear photo from above or at an angle showing the full driveway
+                      <p className="text-gray-600 mb-4 text-sm md:text-base">
+                        Take a clear photo showing the full driveway
                       </p>
-                      <span className="inline-block px-6 py-3 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all">
-                        Choose Photo
+                      <span className="inline-block px-6 py-3 bg-amber-500 hover:bg-amber-600 active:bg-amber-600 text-white font-semibold rounded-full transition-all text-base">
+                        Take or Choose Photo
                       </span>
-                      <p className="text-sm text-gray-400 mt-3">
+                      <p className="text-xs md:text-sm text-gray-400 mt-3">
                         JPG, PNG up to 10MB
                       </p>
                     </div>
@@ -129,6 +129,7 @@ export default function DriveAnalyzer() {
                       ref={fileInputRef}
                       type="file"
                       accept="image/*"
+                      capture="environment"
                       onChange={handleImageUpload}
                       className="hidden"
                     />
@@ -166,10 +167,10 @@ export default function DriveAnalyzer() {
                 <button
                   onClick={analyzeImage}
                   disabled={isAnalyzing}
-                  className={`w-full py-4 rounded-xl font-bold text-lg transition-all ${
+                  className={`w-full py-4 rounded-xl font-bold text-base md:text-lg transition-all ${
                     isAnalyzing
                       ? "bg-gray-200 text-gray-500 cursor-not-allowed"
-                      : "bg-amber-500 hover:bg-amber-600 text-white transform hover:scale-[1.02]"
+                      : "bg-amber-500 hover:bg-amber-600 active:bg-amber-600 text-white"
                   }`}
                 >
                   {isAnalyzing ? (
