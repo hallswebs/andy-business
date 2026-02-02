@@ -1,15 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import dynamic from "next/dynamic";
-
-const HeroWithCalculator = dynamic(() => import("@/components/HeroWithCalculator"), {
-  ssr: true,
-});
-
-const DriveAnalyzer = dynamic(() => import("@/components/DriveAnalyzer"), {
-  ssr: false,
-  loading: () => <div className="py-24 bg-zinc-900 text-center text-white">Loading...</div>,
-});
+import HeroWithCalculator from "@/components/HeroWithCalculator";
+import DriveAnalyzer from "@/components/DriveAnalyzer";
 
 const services = [
   {
