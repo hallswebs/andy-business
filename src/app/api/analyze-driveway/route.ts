@@ -19,12 +19,31 @@ export async function POST(request: NextRequest) {
     }
 
     // Extract base64 data and mime type from data URL
-    const matches = image.match(/^data:([^;]+);base64,(.+)$/);
-    if (!matches) {
-      return NextResponse.json({ error: "Invalid image format" }, { status: 400 });
+    // Handle various formats including those with extra parameters
+    let mimeType = "image/jpeg";
+    let base64Data = "";
+    
+    if (image.startsWith("data:")) {
+      const commaIndex = image.indexOf(",");
+      if (commaIndex === -1) {
+        return NextResponse.json({ error: "Invalid image format" }, { status: 400 });
+      }
+      const header = image.substring(0, commaIndex);
+      base64Data = image.substring(commaIndex + 1);
+      
+      // Extract mime type from header like "data:image/jpeg;base64"
+      const mimeMatch = header.match(/data:([^;,]+)/);
+      if (mimeMatch) {
+        mimeType = mimeMatch[1];
+      }
+    } else {
+      // Assume it's raw base64
+      base64Data = image;
     }
-    const mimeType = matches[1];
-    const base64Data = matches[2];
+
+    if (!base64Data) {
+      return NextResponse.json({ error: "No image data found" }, { status: 400 });
+    }
 
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`,
