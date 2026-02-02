@@ -23,26 +23,44 @@ export async function POST(request: NextRequest) {
     let mimeType = "image/jpeg";
     let base64Data = "";
     
-    if (image.startsWith("data:")) {
-      const commaIndex = image.indexOf(",");
-      if (commaIndex === -1) {
-        return NextResponse.json({ error: "Invalid image format" }, { status: 400 });
+    try {
+      if (typeof image !== "string") {
+        return NextResponse.json({ error: "Invalid image data type" }, { status: 400 });
       }
-      const header = image.substring(0, commaIndex);
-      base64Data = image.substring(commaIndex + 1);
-      
-      // Extract mime type from header like "data:image/jpeg;base64"
-      const mimeMatch = header.match(/data:([^;,]+)/);
-      if (mimeMatch) {
-        mimeType = mimeMatch[1];
-      }
-    } else {
-      // Assume it's raw base64
-      base64Data = image;
-    }
 
-    if (!base64Data) {
-      return NextResponse.json({ error: "No image data found" }, { status: 400 });
+      if (image.startsWith("data:")) {
+        const commaIndex = image.indexOf(",");
+        if (commaIndex === -1) {
+          return NextResponse.json({ error: "Invalid image format" }, { status: 400 });
+        }
+        const header = image.substring(0, commaIndex);
+        base64Data = image.substring(commaIndex + 1);
+        
+        // Extract mime type from header like "data:image/jpeg;base64"
+        const mimeMatch = header.match(/data:([^;,]+)/);
+        if (mimeMatch) {
+          mimeType = mimeMatch[1];
+        }
+      } else {
+        // Assume it's raw base64
+        base64Data = image;
+      }
+
+      // Clean the base64 string - remove any whitespace, newlines, or invalid characters
+      base64Data = base64Data.replace(/[\s\r\n]+/g, "");
+      
+      // Validate that it looks like base64
+      if (!/^[A-Za-z0-9+/=]+$/.test(base64Data)) {
+        console.error("Invalid base64 characters detected");
+        return NextResponse.json({ error: "Invalid image encoding" }, { status: 400 });
+      }
+
+      if (!base64Data || base64Data.length < 100) {
+        return NextResponse.json({ error: "Image data too small or empty" }, { status: 400 });
+      }
+    } catch (parseError) {
+      console.error("Error parsing image data:", parseError);
+      return NextResponse.json({ error: "Failed to process image" }, { status: 400 });
     }
 
     const response = await fetch(
