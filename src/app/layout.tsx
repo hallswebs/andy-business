@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -17,10 +17,15 @@ const inter = Inter({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 5,
+};
+
 export const metadata: Metadata = {
   title: "Resin Driveways London & South England | Halls Landscape Construction",
   description: "South England's leading resin driveway specialists. Premium resin-bound driveways, landscaping, fencing & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes.",
-  viewport: "width=device-width, initial-scale=1, maximum-scale=5",
   icons: {
     icon: "/Images/logo.jpg",
     apple: "/Images/logo.jpg",
