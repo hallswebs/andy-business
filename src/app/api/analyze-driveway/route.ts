@@ -1,17 +1,30 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-
 export async function POST(request: NextRequest) {
   try {
+    const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
+    
+    if (!GEMINI_API_KEY) {
+      console.error("GEMINI_API_KEY not configured");
+      return NextResponse.json(
+        { error: "AI service not configured. Please contact support." },
+        { status: 500 }
+      );
+    }
+
     const { image } = await request.json();
 
     if (!image) {
       return NextResponse.json({ error: "No image provided" }, { status: 400 });
     }
 
-    // Extract base64 data from data URL
-    const base64Data = image.split(",")[1];
+    // Extract base64 data and mime type from data URL
+    const matches = image.match(/^data:([^;]+);base64,(.+)$/);
+    if (!matches) {
+      return NextResponse.json({ error: "Invalid image format" }, { status: 400 });
+    }
+    const mimeType = matches[1];
+    const base64Data = matches[2];
 
     const response = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`,
@@ -43,7 +56,7 @@ Only respond with valid JSON, no other text.`
                 },
                 {
                   inline_data: {
-                    mime_type: "image/jpeg",
+                    mime_type: mimeType,
                     data: base64Data,
                   },
                 },
