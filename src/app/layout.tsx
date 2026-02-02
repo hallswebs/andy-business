@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ResinEstimateBubble from "@/components/ResinEstimateBubble";
+import StickyMobileCall from "@/components/StickyMobileCall";
 
 const playfair = Playfair_Display({
   variable: "--font-playfair",
@@ -24,12 +25,109 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://hallslandscape.co.uk"),
   title: "Resin Driveways London & South England | Halls Landscape Construction",
-  description: "South England's leading resin driveway specialists. Premium resin-bound driveways, landscaping, fencing & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes.",
+  description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects completed. Premium resin-bound driveways, landscaping & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes, 10-year guarantee.",
+  keywords: ["resin driveways", "resin bound driveways", "driveway installers London", "resin driveway cost", "landscaping London", "artificial grass", "driveway contractors Surrey", "resin paving", "driveway specialists"],
+  authors: [{ name: "Halls Landscape Construction" }],
+  creator: "Halls Landscape Construction",
+  publisher: "Halls Landscape Construction",
+  robots: "index, follow",
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: "https://hallslandscape.co.uk",
+    siteName: "Halls Landscape Construction",
+    title: "Resin Driveways London & South England | Halls Landscape Construction",
+    description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects. Premium resin-bound driveways, landscaping & artificial grass. Free quotes, 10-year guarantee.",
+    images: [
+      {
+        url: "/Images/resin%20drive%20gerrards%20x.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Beautiful resin driveway installation by Halls Landscape Construction",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Resin Driveways London & South England | Halls Landscape Construction",
+    description: "South England's premier resin driveway installers. Free quotes, 10-year guarantee.",
+    images: ["/Images/resin%20drive%20gerrards%20x.jpg"],
+  },
   icons: {
     icon: "/Images/logo.jpg",
     apple: "/Images/logo.jpg",
   },
+  alternates: {
+    canonical: "https://hallslandscape.co.uk",
+  },
+};
+
+// Structured data for Google rich results
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://hallslandscape.co.uk/#organization",
+      "name": "Halls Landscape Construction",
+      "description": "South England's premier resin driveway installers with 10+ years experience",
+      "url": "https://hallslandscape.co.uk",
+      "telephone": "+447760534801",
+      "email": "info@hallslandscape.co.uk",
+      "logo": "https://hallslandscape.co.uk/Images/logo.jpg",
+      "image": "https://hallslandscape.co.uk/Images/resin%20drive%20gerrards%20x.jpg",
+      "priceRange": "££-£££",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "London",
+        "addressRegion": "Greater London",
+        "addressCountry": "GB"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "51.5074",
+        "longitude": "-0.1278"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "London" },
+        { "@type": "AdministrativeArea", "name": "Surrey" },
+        { "@type": "AdministrativeArea", "name": "Berkshire" },
+        { "@type": "AdministrativeArea", "name": "Kent" },
+        { "@type": "AdministrativeArea", "name": "Essex" },
+        { "@type": "AdministrativeArea", "name": "Hertfordshire" }
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5",
+        "reviewCount": "47"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Landscaping Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Resin Driveways" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landscaping" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Artificial Grass" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fencing & Decking" } }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hallslandscape.co.uk/#website",
+      "url": "https://hallslandscape.co.uk",
+      "name": "Halls Landscape Construction",
+      "publisher": { "@id": "https://hallslandscape.co.uk/#organization" }
+    }
+  ]
 };
 
 export default function RootLayout({
@@ -39,6 +137,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
+      </head>
       <body
         className={`${playfair.variable} ${inter.variable} font-sans antialiased`}
       >
@@ -46,6 +150,7 @@ export default function RootLayout({
         {children}
         <Footer />
         <ResinEstimateBubble />
+        <StickyMobileCall />
       </body>
     </html>
   );
