@@ -43,21 +43,21 @@ export default function HeroWithCalculator() {
 
   return (
     <section className="relative min-h-screen bg-black pt-20">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-black via-zinc-900 to-black"></div>
+      {/* Background - solid black */}
+      <div className="absolute inset-0 bg-black"></div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 py-12 md:py-20">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           
           {/* Left Side - Branding & Info */}
           <div className="text-center lg:text-left">
-            <div className="flex justify-center lg:justify-start mb-6">
+            <div className="flex justify-center lg:justify-start mb-8">
               <Image
                 src="/Images/logo.jpg"
                 alt="Halls Landscape Construction"
-                width={140}
-                height={140}
-                className="rounded-full border-4 border-amber-500 shadow-2xl"
+                width={220}
+                height={220}
+                className="shadow-2xl"
               />
             </div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight">
