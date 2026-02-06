@@ -44,7 +44,7 @@ export default function HeroWithCalculator() {
   return (
     <section className="relative bg-black pt-20">
       {/* Hero Image - Landscape Banner */}
-      <div className="relative w-full h-[50vh] md:h-[60vh]">
+      <div className="relative w-full h-[40vh] md:h-[50vh]">
         <Image
           src="/Images/resin%20drive%20gerrards%20x.jpg"
           alt="Premium Resin Driveway by Halls Landscape Construction"
@@ -52,32 +52,29 @@ export default function HeroWithCalculator() {
           className="object-cover object-center"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black" />
-        
-        {/* Centered Content Over Image */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-          <Image
-            src="/Images/logo.jpg"
-            alt="Halls Landscape Construction"
-            width={140}
-            height={140}
-            className="rounded-full shadow-2xl mb-6 border-4 border-white/20"
-          />
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
-            Halls Landscape Construction
-          </h1>
-          <p className="text-amber-400 text-lg md:text-2xl font-medium mb-4">
-            South England&apos;s Leading Resin Driveway Specialists
-          </p>
-          <div className="flex flex-wrap justify-center gap-4 text-white/90 text-sm md:text-base">
-            <span className="flex items-center gap-1">
-              <span className="text-yellow-400">★★★★★</span> 5.0 Rating
-            </span>
-            <span>•</span>
-            <span>10 Year Guarantee</span>
-            <span>•</span>
-            <span>Vuba Approved</span>
-          </div>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black" />
+      </div>
+
+      {/* Logo & Text Section - Below Image */}
+      <div className="bg-black text-center px-6 py-12">
+        <Image
+          src="/Images/logo.jpg"
+          alt="Halls Landscape Construction"
+          width={280}
+          height={280}
+          className="mx-auto mb-8"
+        />
+        <p className="text-amber-400 text-xl md:text-2xl font-medium mb-6">
+          South England&apos;s Leading Resin Driveway Specialists
+        </p>
+        <div className="flex flex-wrap justify-center gap-4 text-white/90 text-sm md:text-base">
+          <span className="flex items-center gap-1">
+            <span className="text-yellow-400">★★★★★</span> 5.0 Rating
+          </span>
+          <span>•</span>
+          <span>10 Year Guarantee</span>
+          <span>•</span>
+          <span>Vuba Approved</span>
         </div>
       </div>
 
