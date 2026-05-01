@@ -154,7 +154,7 @@ export default async function AreaPage({ params }: Props) {
   ];
 
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -179,10 +179,10 @@ export default async function AreaPage({ params }: Props) {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-white mb-6">
                 Your Local Landscaping Experts in {area.name}
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
                 <p>{area.intro}</p>
                 <p>{area.characteristics}</p>
               </div>
@@ -197,18 +197,18 @@ export default async function AreaPage({ params }: Props) {
       </section>
 
       {/* Local Services */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Services</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">What We Offer in {area.name}</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Services</p>
+            <h2 className="text-4xl font-bold text-white mb-6">What We Offer in {area.name}</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             {area.services.map((service) => (
-              <div key={service} className="flex items-center gap-4 p-6 bg-white rounded-xl">
+              <div key={service} className="flex items-center gap-4 p-6 bg-white/5 rounded-xl border border-white/10">
                 <span className="text-amber-500 text-2xl">✓</span>
-                <span className="text-gray-800 font-medium text-lg">{service}</span>
+                <span className="text-white font-medium text-lg">{service}</span>
               </div>
             ))}
           </div>
@@ -218,12 +218,12 @@ export default async function AreaPage({ params }: Props) {
               <Link
                 key={service.name}
                 href={service.href}
-                className="p-6 bg-white rounded-xl text-center hover:shadow-lg transition-shadow group"
+                className="p-6 bg-white/5 rounded-xl border border-white/10 text-center hover:shadow-lg transition-shadow group"
               >
-                <h3 className="font-bold text-gray-900 group-hover:text-amber-600 transition-colors">
+                <h3 className="font-bold text-white group-hover:text-amber-400 transition-colors">
                   {service.name}
                 </h3>
-                <p className="text-amber-600 text-sm mt-2">Learn more →</p>
+                <p className="text-amber-400 text-sm mt-2">Learn more →</p>
               </Link>
             ))}
           </div>
@@ -270,9 +270,9 @@ export default async function AreaPage({ params }: Props) {
       </section>
 
       {/* Other Areas */}
-      <section className="py-16 px-6 bg-gray-50">
+      <section className="py-16 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-gray-600 mb-6">We also serve nearby areas:</p>
+          <p className="text-gray-400 mb-6">We also serve nearby areas:</p>
           <div className="flex flex-wrap justify-center gap-3">
             {Object.entries(areaData)
               .filter(([slug]) => slug !== areaSlug)
@@ -281,7 +281,7 @@ export default async function AreaPage({ params }: Props) {
                 <Link
                   key={slug}
                   href={`/areas/${slug}`}
-                  className="px-4 py-2 bg-white border border-gray-200 rounded-full hover:border-amber-500 hover:text-amber-600 transition-all duration-300 text-sm"
+                  className="px-4 py-2 bg-white/5 border border-white/10 rounded-full hover:border-amber-500/30 hover:text-amber-400 transition-all duration-300 text-sm text-gray-300"
                 >
                   {data.name}
                 </Link>

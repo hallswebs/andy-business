@@ -38,7 +38,7 @@ const stats = [
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -57,9 +57,9 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Story</p>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">Built on Passion, Driven by Excellence</h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+              <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Story</p>
+              <h2 className="text-4xl font-bold text-white mb-6">Built on Passion, Driven by Excellence</h2>
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
                 <p>
                   Halls Landscape Construction began with a simple belief: that every home deserves an outdoor space that inspires. What started as a one-man operation has grown into a trusted team of skilled craftsmen, designers, and project managers.
                 </p>
@@ -81,13 +81,13 @@ export default function AboutPage() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 px-6 bg-gray-50">
+      <section className="py-16 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="text-5xl font-bold text-amber-600 mb-2">{stat.number}</p>
-                <p className="text-gray-600 font-medium">{stat.label}</p>
+                <p className="text-5xl font-bold text-amber-400 mb-2">{stat.number}</p>
+                <p className="text-gray-400 font-medium">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -98,16 +98,16 @@ export default function AboutPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Values</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">What Sets Us Apart</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Values</p>
+            <h2 className="text-4xl font-bold text-white mb-6">What Sets Us Apart</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {values.map((value) => (
               <div key={value.title} className="text-center p-8">
                 <div className="text-5xl mb-6">{value.icon}</div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{value.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{value.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{value.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{value.description}</p>
               </div>
             ))}
           </div>
@@ -115,9 +115,9 @@ export default function AboutPage() {
       </section>
 
       {/* Accreditations */}
-      <section className="py-16 px-6 bg-gray-50">
+      <section className="py-16 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-amber-600 font-semibold tracking-widest uppercase mb-6">Trusted & Accredited</p>
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-6">Trusted & Accredited</p>
           <div className="flex flex-wrap justify-center gap-12 items-center">
             <div className="text-gray-400 text-lg font-medium">✓ Checkatrade Approved</div>
             <div className="text-gray-400 text-lg font-medium">✓ Marshalls Register</div>

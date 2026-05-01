@@ -60,7 +60,7 @@ const process = [
 
 export default function ResinDrivewaysPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -90,10 +90,10 @@ export default function ResinDrivewaysPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-white mb-6">
                 What is Resin Bound Paving?
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
                 <p>
                   Resin bound paving is a mixture of natural aggregate stones and clear UV-stable resin, hand-trowelled onto a prepared base to create a smooth, durable, and permeable surface. Unlike resin bonded (where stones sit on top of resin), resin bound fully encapsulates each stone, creating a strong, flexible, and incredibly long-lasting finish.
                 </p>
@@ -188,18 +188,18 @@ export default function ResinDrivewaysPage() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Why Choose Resin</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Benefits of Resin Driveways</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Why Choose Resin</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Benefits of Resin Driveways</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {benefits.map((benefit) => (
-              <div key={benefit.title} className="bg-white p-8 rounded-2xl shadow-sm">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{benefit.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
+              <div key={benefit.title} className="bg-white/5 p-8 rounded-2xl border border-white/10">
+                <h3 className="text-xl font-bold text-white mb-3">{benefit.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{benefit.description}</p>
               </div>
             ))}
           </div>
@@ -213,8 +213,8 @@ export default function ResinDrivewaysPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Process</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">How It Works</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Process</p>
+            <h2 className="text-4xl font-bold text-white mb-6">How It Works</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -223,8 +223,8 @@ export default function ResinDrivewaysPage() {
                 <div className="w-16 h-16 bg-amber-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
                   {item.step}
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{item.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>

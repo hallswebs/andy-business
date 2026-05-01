@@ -48,9 +48,9 @@ export default function HeroWithCalculator() {
   };
 
   return (
-    <section className="relative bg-black pt-20">
-      {/* Hero Image - Landscape Banner */}
-      <div className="relative w-full h-[50vh] md:h-[60vh]">
+    <section className="relative bg-black">
+      {/* Hero Image - Full Screen */}
+      <div className="relative w-full min-h-screen">
         <Image
           src="/Images/resin%20drive%20gerrards%20x.jpg"
           alt="Premium Resin Driveway by Halls Landscape Construction"
@@ -58,68 +58,61 @@ export default function HeroWithCalculator() {
           className="object-cover object-center"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/80" />
         
         {/* Centered Content Over Image */}
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6 pt-20">
           <Image
             src="/Images/logo.jpg"
             alt="Halls Landscape Construction"
-            width={140}
-            height={140}
-            className="rounded-full shadow-2xl mb-6 border-4 border-white/20"
+            width={120}
+            height={120}
+            className="rounded-full shadow-2xl mb-6 border-4 border-amber-400/40"
           />
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
-            Halls Landscape Construction
-          </h1>
-          <p className="text-amber-400 text-lg md:text-2xl font-medium mb-4">
-            South England&apos;s Leading Resin Driveway Specialists
+          <p className="text-amber-400 font-semibold tracking-widest uppercase text-sm md:text-base mb-4">
+            South England&apos;s Trusted Landscape Specialists
           </p>
-          <div className="flex flex-wrap justify-center gap-4 text-white/90 text-sm md:text-base mb-8">
-            <span className="flex items-center gap-1">
-              <span className="text-yellow-400">★★★★★</span> 5.0 Rating
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+            Your Vision,<br className="hidden sm:block" /> Our Craft
+          </h1>
+          <p className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+            Premium resin driveways, bespoke landscaping, fencing & artificial grass — transforming outdoor spaces across London &amp; the South East.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-4 text-white/80 text-sm mb-10">
+            <span className="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+              <span className="text-yellow-400">★★★★★</span> 5.0 Google Rating
             </span>
-            <span>•</span>
-            <span>10 Year Guarantee</span>
-            <span>•</span>
-            <span>Vuba Approved</span>
+            <span className="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+              🏆 10-Year Guarantee
+            </span>
+            <span className="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full border border-white/20">
+              ✓ Vuba Approved
+            </span>
           </div>
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4">
+            <Link
+              href="/portfolio"
+              className="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-black font-bold rounded-full transition-all text-lg shadow-lg hover:scale-105"
+            >
+              View Our Work
+            </Link>
             <button
               onClick={() => setShowCalculator(true)}
-              className="px-8 py-4 bg-amber-500 hover:bg-amber-600 text-black font-bold rounded-full transition-all text-lg shadow-lg hover:scale-105"
+              className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-full transition-all text-lg backdrop-blur-sm border border-white/30 hover:border-amber-400"
             >
-              Get Instant Quote
+              Free Estimates
             </button>
-            <a
-              href="tel:07760534801"
-              className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-semibold rounded-full transition-all text-lg backdrop-blur-sm border border-white/20"
-            >
-              📞 07760 534801
-            </a>
           </div>
         </div>
-      </div>
 
-      {/* Contact Section Below */}
-      <div className="bg-black py-8 px-6">
-        <div className="max-w-4xl mx-auto flex flex-col sm:flex-row gap-4 justify-center items-center">
-          <a
-            href="https://wa.me/447557996465"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-6 py-3 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-full transition-all text-center"
-          >
-            WhatsApp Us
-          </a>
-          <Link
-            href="/contact"
-            className="px-6 py-3 border-2 border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-black font-semibold rounded-full transition-all text-center"
-          >
-            Book Free Site Visit
-          </Link>
+        {/* Scroll indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white/50 flex flex-col items-center gap-2 animate-bounce">
+          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+          </svg>
         </div>
       </div>
 
@@ -133,11 +126,11 @@ export default function HeroWithCalculator() {
           />
           
           {/* Modal */}
-          <div className="relative bg-white rounded-3xl shadow-2xl p-6 md:p-8 max-w-md w-full max-h-[90vh] overflow-y-auto">
+          <div className="relative bg-zinc-900 rounded-3xl shadow-2xl p-6 md:p-8 max-w-md w-full max-h-[90vh] overflow-y-auto border border-white/10">
             {/* Close Button */}
             <button
               onClick={closeCalculator}
-              className="absolute top-4 right-4 w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 transition-colors"
+              className="absolute top-4 right-4 w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors text-white"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -145,10 +138,10 @@ export default function HeroWithCalculator() {
             </button>
 
             <div className="text-center mb-6">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+              <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">
                 Get Your Instant Quote
               </h2>
-              <p className="text-gray-600 text-sm">
+              <p className="text-gray-400 text-sm">
                 Full excavation & resin installation
               </p>
             </div>
@@ -183,7 +176,7 @@ export default function HeroWithCalculator() {
                   {!useCustomArea ? (
                     <div className="grid grid-cols-2 gap-3">
                       <div>
-                        <label className="block text-xs font-medium text-gray-700 mb-1">
+                        <label className="block text-xs font-medium text-gray-400 mb-1">
                           Length (m)
                         </label>
                         <input
@@ -194,11 +187,11 @@ export default function HeroWithCalculator() {
                           placeholder="e.g. 10"
                           min="0"
                           step="0.1"
-                          className="w-full px-3 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                          className="w-full px-3 py-3 bg-black border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
                         />
                       </div>
                       <div>
-                        <label className="block text-xs font-medium text-gray-700 mb-1">
+                        <label className="block text-xs font-medium text-gray-400 mb-1">
                           Width (m)
                         </label>
                         <input
@@ -209,13 +202,13 @@ export default function HeroWithCalculator() {
                           placeholder="e.g. 5"
                           min="0"
                           step="0.1"
-                          className="w-full px-3 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                          className="w-full px-3 py-3 bg-black border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
                         />
                       </div>
                     </div>
                   ) : (
                     <div>
-                      <label className="block text-xs font-medium text-gray-700 mb-1">
+                      <label className="block text-xs font-medium text-gray-400 mb-1">
                         Total Area (m²)
                       </label>
                       <input
@@ -226,7 +219,7 @@ export default function HeroWithCalculator() {
                         placeholder="e.g. 50"
                         min="0"
                         step="0.1"
-                        className="w-full px-3 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                        className="w-full px-3 py-3 bg-black border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
                       />
                     </div>
                   )}
@@ -239,8 +232,8 @@ export default function HeroWithCalculator() {
                 </div>
 
                 {/* What's Included */}
-                <div className="bg-gray-50 rounded-xl p-3 mb-5 text-xs text-gray-600 text-center">
-                  <span className="font-semibold text-gray-900">Includes:</span> Full excavation, sub-base, tarmac, edging, Vuba resin & 10yr guarantee
+                <div className="bg-black/50 rounded-xl p-3 mb-5 text-xs text-gray-400 text-center">
+                  <span className="font-semibold text-white">Includes:</span> Full excavation, sub-base, tarmac, edging, Vuba resin & 10yr guarantee
                 </div>
 
                 {/* Calculate Button */}
@@ -249,8 +242,8 @@ export default function HeroWithCalculator() {
                   disabled={area <= 0}
                   className={`w-full py-4 rounded-xl font-bold text-lg transition-all ${
                     area > 0
-                      ? "bg-amber-500 hover:bg-amber-600 text-white transform hover:scale-[1.02]"
-                      : "bg-gray-200 text-gray-400 cursor-not-allowed"
+                      ? "bg-amber-500 hover:bg-amber-400 text-black transform hover:scale-[1.02]"
+                      : "bg-white/10 text-gray-600 cursor-not-allowed"
                   }`}
                 >
                   Get My Quote

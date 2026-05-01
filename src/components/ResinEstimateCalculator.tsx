@@ -47,25 +47,25 @@ export default function ResinEstimateCalculator() {
   };
 
   return (
-    <section className="py-24 px-6 bg-gradient-to-br from-amber-50 to-orange-50">
+    <section className="py-24 px-6 bg-gradient-to-br from-amber-500/10 to-orange-500/10">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">
+          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">
             Instant Pricing
           </p>
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl font-bold text-white mb-4">
             Get Your Free Estimate
           </h2>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
+          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
             Use our calculator to get an instant estimate for your resin bound driveway. 
             Prices are based on current London area averages.
           </p>
         </div>
 
-        <div className="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+        <div className="bg-zinc-900 rounded-3xl shadow-xl p-8 md:p-12">
           {/* Area Input Section */}
           <div className="mb-8">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">
+            <h3 className="text-xl font-bold text-white mb-4">
               1. Enter Your Driveway Dimensions
             </h3>
             
@@ -76,7 +76,7 @@ export default function ResinEstimateCalculator() {
                 className={`flex-1 py-3 px-4 rounded-xl font-semibold transition-all ${
                   !useCustomArea
                     ? "bg-amber-500 text-white"
-                    : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    : "bg-white/10 text-gray-400 hover:bg-white/20"
                 }`}
               >
                 Length × Width
@@ -86,7 +86,7 @@ export default function ResinEstimateCalculator() {
                 className={`flex-1 py-3 px-4 rounded-xl font-semibold transition-all ${
                   useCustomArea
                     ? "bg-amber-500 text-white"
-                    : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                    : "bg-white/10 text-gray-400 hover:bg-white/20"
                 }`}
               >
                 I Know My m²
@@ -96,7 +96,7 @@ export default function ResinEstimateCalculator() {
             {!useCustomArea ? (
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                  <label className="block text-sm font-medium text-gray-300 mb-2">
                     Length (metres)
                   </label>
                   <input
@@ -107,11 +107,11 @@ export default function ResinEstimateCalculator() {
                     placeholder="e.g. 10"
                     min="0"
                     step="0.1"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                    className="w-full px-4 py-3 border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base bg-black text-white placeholder-gray-600"
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                  <label className="block text-sm font-medium text-gray-300 mb-2">
                     Width (metres)
                   </label>
                   <input
@@ -122,13 +122,13 @@ export default function ResinEstimateCalculator() {
                     placeholder="e.g. 5"
                     min="0"
                     step="0.1"
-                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                    className="w-full px-4 py-3 border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base bg-black text-white placeholder-gray-600"
                   />
                 </div>
               </div>
             ) : (
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">
+                <label className="block text-sm font-medium text-gray-300 mb-2">
                   Total Area (m²)
                 </label>
                 <input
@@ -139,13 +139,13 @@ export default function ResinEstimateCalculator() {
                   placeholder="e.g. 50"
                   min="0"
                   step="0.1"
-                  className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base"
+                  className="w-full px-4 py-3 border border-white/20 rounded-xl focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base bg-black text-white placeholder-gray-600"
                 />
               </div>
             )}
 
             {area > 0 && (
-              <p className="mt-3 text-amber-600 font-semibold">
+              <p className="mt-3 text-amber-400 font-semibold">
                 Total Area: {area.toFixed(1)} m²
               </p>
             )}
@@ -153,7 +153,7 @@ export default function ResinEstimateCalculator() {
 
           {/* Base Preparation Selection */}
           <div className="mb-8">
-            <h3 className="text-xl font-bold text-gray-900 mb-4">
+            <h3 className="text-xl font-bold text-white mb-4">
               2. Current Base Condition
             </h3>
             <div className="grid md:grid-cols-3 gap-4">
@@ -161,34 +161,34 @@ export default function ResinEstimateCalculator() {
                 onClick={() => setBaseType("existing")}
                 className={`p-4 rounded-xl border-2 transition-all text-left ${
                   baseType === "existing"
-                    ? "border-amber-500 bg-amber-50"
-                    : "border-gray-200 hover:border-amber-300"
+                    ? "border-amber-500 bg-amber-500/10"
+                    : "border-white/10 hover:border-amber-300"
                 }`}
               >
-                <div className="font-bold text-gray-900 mb-1">Good Condition</div>
-                <div className="text-sm text-gray-600">Solid, level existing base</div>
+                <div className="font-bold text-white mb-1">Good Condition</div>
+                <div className="text-sm text-gray-400">Solid, level existing base</div>
               </button>
               <button
                 onClick={() => setBaseType("overlay")}
                 className={`p-4 rounded-xl border-2 transition-all text-left ${
                   baseType === "overlay"
-                    ? "border-amber-500 bg-amber-50"
-                    : "border-gray-200 hover:border-amber-300"
+                    ? "border-amber-500 bg-amber-500/10"
+                    : "border-white/10 hover:border-amber-300"
                 }`}
               >
-                <div className="font-bold text-gray-900 mb-1">Needs Prep</div>
-                <div className="text-sm text-gray-600">Minor repairs needed</div>
+                <div className="font-bold text-white mb-1">Needs Prep</div>
+                <div className="text-sm text-gray-400">Minor repairs needed</div>
               </button>
               <button
                 onClick={() => setBaseType("newBase")}
                 className={`p-4 rounded-xl border-2 transition-all text-left ${
                   baseType === "newBase"
-                    ? "border-amber-500 bg-amber-50"
-                    : "border-gray-200 hover:border-amber-300"
+                    ? "border-amber-500 bg-amber-500/10"
+                    : "border-white/10 hover:border-amber-300"
                 }`}
               >
-                <div className="font-bold text-gray-900 mb-1">New Base</div>
-                <div className="text-sm text-gray-600">Full sub-base required</div>
+                <div className="font-bold text-white mb-1">New Base</div>
+                <div className="text-sm text-gray-400">Full sub-base required</div>
               </button>
             </div>
           </div>
@@ -201,7 +201,7 @@ export default function ResinEstimateCalculator() {
               className={`flex-1 py-4 rounded-xl font-bold text-lg transition-all ${
                 area > 0
                   ? "bg-amber-500 hover:bg-amber-600 text-white transform hover:scale-[1.02]"
-                  : "bg-gray-200 text-gray-400 cursor-not-allowed"
+                  : "bg-white/10 text-gray-400 cursor-not-allowed"
               }`}
             >
               Calculate Estimate
@@ -209,7 +209,7 @@ export default function ResinEstimateCalculator() {
             {showEstimate && (
               <button
                 onClick={resetCalculator}
-                className="px-6 py-4 rounded-xl font-bold text-lg bg-gray-100 text-gray-600 hover:bg-gray-200 transition-all"
+                className="px-6 py-4 rounded-xl font-bold text-lg bg-white/10 text-gray-400 hover:bg-white/20 transition-all"
               >
                 Reset
               </button>
@@ -258,17 +258,17 @@ export default function ResinEstimateCalculator() {
 
         {/* Price Breakdown Info */}
         <div className="mt-12 grid md:grid-cols-3 gap-6">
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center">
-            <div className="text-3xl font-bold text-gray-900 mb-2">Vuba</div>
-            <div className="text-gray-600">Approved Installers</div>
+          <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-white mb-2">Vuba</div>
+            <div className="text-gray-400">Approved Installers</div>
           </div>
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center">
-            <div className="text-3xl font-bold text-gray-900 mb-2">2-3 Days</div>
-            <div className="text-gray-600">Typical installation time</div>
+          <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-white mb-2">2-3 Days</div>
+            <div className="text-gray-400">Typical installation time</div>
           </div>
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center">
-            <div className="text-3xl font-bold text-gray-900 mb-2">10 Year</div>
-            <div className="text-gray-600">Guarantee included</div>
+          <div className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 text-center">
+            <div className="text-3xl font-bold text-white mb-2">10 Year</div>
+            <div className="text-gray-400">Guarantee included</div>
           </div>
         </div>
       </div>

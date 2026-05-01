@@ -77,7 +77,7 @@ const regions = [
 
 export default function AreasPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -92,32 +92,32 @@ export default function AreasPage() {
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 px-6 bg-amber-500">
+      <section className="py-12 px-6 bg-zinc-900 border-y border-white/10">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
-            <div className="text-4xl font-bold text-black">6</div>
-            <div className="text-black/80">Counties Covered</div>
+            <div className="text-4xl font-bold text-amber-400">6</div>
+            <div className="text-gray-400">Counties Covered</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-black">36+</div>
-            <div className="text-black/80">Areas Served</div>
+            <div className="text-4xl font-bold text-amber-400">36+</div>
+            <div className="text-gray-400">Areas Served</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-black">500+</div>
-            <div className="text-black/80">Projects Completed</div>
+            <div className="text-4xl font-bold text-amber-400">500+</div>
+            <div className="text-gray-400">Projects Completed</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-black">10yr</div>
-            <div className="text-black/80">Guarantee</div>
+            <div className="text-4xl font-bold text-amber-400">10yr</div>
+            <div className="text-gray-400">Guarantee</div>
           </div>
         </div>
       </section>
 
       {/* Regions Grid */}
       {regions.map((regionData) => (
-        <section key={regionData.region} className="py-16 px-6 odd:bg-gray-50">
+        <section key={regionData.region} className="py-16 px-6 odd:bg-zinc-900/50">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-3xl font-bold text-gray-900 mb-8 flex items-center gap-3">
+            <h2 className="text-3xl font-bold text-white mb-8 flex items-center gap-3">
               <span className="w-2 h-8 bg-amber-500 rounded-full"></span>
               {regionData.region}
             </h2>
@@ -126,18 +126,18 @@ export default function AreasPage() {
                 <Link
                   key={area.slug}
                   href={`/areas/${area.slug}`}
-                  className="group p-6 bg-white rounded-2xl hover:bg-amber-50 transition-all duration-300 border border-gray-100 hover:border-amber-200 hover:shadow-lg"
+                  className="group p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/5 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg"
                 >
                   <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-xl font-bold text-gray-900 group-hover:text-amber-700 transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">
                       {area.name}
                     </h3>
-                    <span className="text-xs bg-amber-100 text-amber-700 px-2 py-1 rounded-full whitespace-nowrap">
+                    <span className="text-xs bg-amber-500/20 text-amber-400 px-2 py-1 rounded-full whitespace-nowrap">
                       {area.highlight}
                     </span>
                   </div>
-                  <p className="text-gray-600 text-sm leading-relaxed mb-3">{area.description}</p>
-                  <span className="text-amber-600 font-semibold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                  <p className="text-gray-400 text-sm leading-relaxed mb-3">{area.description}</p>
+                  <span className="text-amber-400 font-semibold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                     Get a free quote <span>→</span>
                   </span>
                 </Link>
@@ -148,12 +148,12 @@ export default function AreasPage() {
       ))}
 
       {/* SEO Content Section */}
-      <section className="py-24 px-6 bg-white">
+      <section className="py-24 px-6 bg-black">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
+          <h2 className="text-3xl font-bold text-white mb-8 text-center">
             Why Choose Us for Your Resin Driveway?
           </h2>
-          <div className="prose prose-lg max-w-none text-gray-600">
+          <div className="prose prose-lg max-w-none text-gray-400">
             <p>
               Halls Landscape Construction is the South of England&apos;s premier resin bound driveway specialist. 
               As approved Vuba installers, we use only the highest quality UV-stable resin systems to create 

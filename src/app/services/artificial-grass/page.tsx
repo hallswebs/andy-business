@@ -75,7 +75,7 @@ const products = [
 
 export default function ArtificialGrassPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -100,10 +100,10 @@ export default function ArtificialGrassPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-white mb-6">
                 The Perfect Lawn, Without the Work
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
                 <p>
                   Modern artificial grass is a far cry from the plastic pitches of old. Today&apos;s premium products are virtually indistinguishable from real grass, with natural colour variations, realistic textures, and a soft feel underfoot.
                 </p>
@@ -125,18 +125,18 @@ export default function ArtificialGrassPage() {
       </section>
 
       {/* Benefits Section */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Why Choose Artificial</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Benefits of Artificial Grass</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Why Choose Artificial</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Benefits of Artificial Grass</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {benefits.map((benefit) => (
-              <div key={benefit.title} className="bg-white p-8 rounded-2xl shadow-sm">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{benefit.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
+              <div key={benefit.title} className="bg-white/5 p-8 rounded-2xl border border-white/10">
+                <h3 className="text-xl font-bold text-white mb-3">{benefit.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{benefit.description}</p>
               </div>
             ))}
           </div>
@@ -147,25 +147,25 @@ export default function ArtificialGrassPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Range</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Premium Grass Options</h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Range</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Premium Grass Options</h2>
+            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
               We offer a carefully curated selection of premium artificial grass to suit every need and budget.
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
             {products.map((product) => (
-              <div key={product.name} className="border border-gray-200 rounded-2xl overflow-hidden">
+              <div key={product.name} className="border border-white/10 rounded-2xl overflow-hidden bg-white/5">
                 <div className="h-48 bg-gradient-to-br from-zinc-600 to-zinc-800 flex items-center justify-center">
                   <p className="text-amber-100">[{product.name} Sample]</p>
                 </div>
                 <div className="p-6">
                   <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-xl font-bold text-gray-900">{product.name}</h3>
-                    <span className="text-sm bg-amber-100 text-amber-700 px-3 py-1 rounded-full">{product.pile}</span>
+                    <h3 className="text-xl font-bold text-white">{product.name}</h3>
+                    <span className="text-sm bg-amber-500/20 text-amber-400 px-3 py-1 rounded-full">{product.pile}</span>
                   </div>
-                  <p className="text-gray-600 mb-4">{product.description}</p>
+                  <p className="text-gray-400 mb-4">{product.description}</p>
                   <p className="text-sm text-gray-500"><strong>Best for:</strong> {product.best}</p>
                 </div>
               </div>
@@ -175,18 +175,18 @@ export default function ArtificialGrassPage() {
       </section>
 
       {/* Applications Section */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Applications</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Perfect For</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Applications</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Perfect For</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {applications.map((app) => (
               <div key={app.title} className="text-center p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{app.title}</h3>
-                <p className="text-gray-600">{app.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{app.title}</h3>
+                <p className="text-gray-400">{app.description}</p>
               </div>
             ))}
           </div>

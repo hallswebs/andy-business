@@ -57,7 +57,7 @@ const features = [
 
 export default function FencingPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -85,11 +85,11 @@ export default function FencingPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Materials</p>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Materials</p>
+              <h2 className="text-4xl font-bold text-white mb-6">
                 Premium Fencing Materials
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg mb-8">
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg mb-8">
                 <p>
                   Quality fencing does more than mark boundaries—it provides security, privacy, and adds significant value to your property. We install only premium fencing materials, ensuring durability and lasting beauty.
                 </p>
@@ -107,9 +107,9 @@ export default function FencingPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
             {fencingOptions.map((option) => (
-              <div key={option.title} className="bg-gray-50 p-6 rounded-xl">
-                <h3 className="text-lg font-bold text-gray-900 mb-2">{option.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{option.description}</p>
+              <div key={option.title} className="bg-white/5 p-6 rounded-xl border border-white/10">
+                <h3 className="text-lg font-bold text-white mb-2">{option.title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{option.description}</p>
               </div>
             ))}
           </div>
@@ -117,21 +117,21 @@ export default function FencingPage() {
       </section>
 
       {/* Fencing Styles Section */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Styles</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Fencing Styles</h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Styles</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Fencing Styles</h2>
+            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
               From contemporary slatted designs to traditional closeboard, we offer a wide range of styles to suit your property.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {fencingStyles.map((style) => (
-              <div key={style.title} className="bg-white p-6 rounded-xl shadow-sm">
-                <h3 className="text-lg font-bold text-gray-900 mb-2">{style.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{style.description}</p>
+              <div key={style.title} className="bg-white/5 p-6 rounded-xl border border-white/10">
+                <h3 className="text-lg font-bold text-white mb-2">{style.title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{style.description}</p>
               </div>
             ))}
           </div>
@@ -142,15 +142,15 @@ export default function FencingPage() {
       <section className="py-24 px-6">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">What&apos;s Included</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">The Full Package</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">What&apos;s Included</p>
+            <h2 className="text-4xl font-bold text-white mb-6">The Full Package</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-4">
             {features.map((feature) => (
-              <div key={feature} className="flex items-center gap-3 p-4 bg-gray-50 rounded-xl">
-                <span className="text-amber-600 text-xl">✓</span>
-                <span className="text-gray-700 font-medium">{feature}</span>
+              <div key={feature} className="flex items-center gap-3 p-4 bg-white/5 rounded-xl border border-white/10">
+                <span className="text-amber-400 text-xl">✓</span>
+                <span className="text-gray-300 font-medium">{feature}</span>
               </div>
             ))}
           </div>

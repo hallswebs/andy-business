@@ -58,7 +58,7 @@ const process = [
 
 export default function LandscapingPage() {
   return (
-    <div className="min-h-screen bg-white pt-20">
+    <div className="min-h-screen bg-black pt-20">
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
         <div className="max-w-4xl mx-auto text-center">
@@ -83,10 +83,10 @@ export default function LandscapingPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <h2 className="text-4xl font-bold text-gray-900 mb-6">
+              <h2 className="text-4xl font-bold text-white mb-6">
                 Complete Garden Transformations
               </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed text-lg">
+              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
                 <p>
                   Your garden should be an extension of your home—a space for relaxation, entertainment, and enjoyment. Whether you dream of a contemporary outdoor room, a traditional English garden, or a family-friendly space, we have the expertise to make it happen.
                 </p>
@@ -108,18 +108,18 @@ export default function LandscapingPage() {
       </section>
 
       {/* Services Section */}
-      <section className="py-24 px-6 bg-gray-50">
+      <section className="py-24 px-6 bg-zinc-900">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">What We Offer</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">Our Landscaping Services</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">What We Offer</p>
+            <h2 className="text-4xl font-bold text-white mb-6">Our Landscaping Services</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service) => (
-              <div key={service.title} className="bg-white p-8 rounded-2xl shadow-sm">
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{service.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{service.description}</p>
+              <div key={service.title} className="bg-white/5 p-8 rounded-2xl border border-white/10">
+                <h3 className="text-xl font-bold text-white mb-3">{service.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{service.description}</p>
               </div>
             ))}
           </div>
@@ -130,8 +130,8 @@ export default function LandscapingPage() {
       <section className="py-24 px-6">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-600 font-semibold tracking-widest uppercase mb-3">Our Process</p>
-            <h2 className="text-4xl font-bold text-gray-900 mb-6">How We Work</h2>
+            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Process</p>
+            <h2 className="text-4xl font-bold text-white mb-6">How We Work</h2>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -140,8 +140,8 @@ export default function LandscapingPage() {
                 <div className="w-16 h-16 bg-amber-500 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
                   {item.step}
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">{item.title}</h3>
-                <p className="text-gray-600 leading-relaxed">{item.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">{item.title}</h3>
+                <p className="text-gray-400 leading-relaxed">{item.description}</p>
               </div>
             ))}
           </div>
