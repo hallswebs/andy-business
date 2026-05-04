@@ -154,20 +154,20 @@ export default async function AreaPage({ params }: Props) {
   ];
 
   return (
-    <div className="min-h-screen bg-black pt-20">
+    <div className="min-h-screen bg-charcoal-900 pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-charcoal-800 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Service Area</p>
+          <p className="text-gold-400 font-semibold tracking-widest uppercase mb-4">Service Area</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Landscaping in {area.fullName}
           </h1>
-          <p className="text-xl text-gray-300 leading-relaxed mb-8">
+          <p className="text-xl text-stone-300 leading-relaxed mb-8">
             Premium landscaping, resin driveways, and outdoor transformations for discerning homeowners in {area.name}.
           </p>
           <Link
             href="/contact"
-            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+            className="inline-block px-10 py-4 bg-gold-500 hover:bg-gold-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
           >
             Get a Free Quote in {area.name}
           </Link>
@@ -182,14 +182,14 @@ export default async function AreaPage({ params }: Props) {
               <h2 className="text-4xl font-bold text-white mb-6">
                 Your Local Landscaping Experts in {area.name}
               </h2>
-              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
+              <div className="space-y-4 text-stone-400 leading-relaxed text-lg">
                 <p>{area.intro}</p>
                 <p>{area.characteristics}</p>
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl flex items-center justify-center">
-                <p className="text-amber-300 text-lg">[{area.name} Project Image]</p>
+              <div className="aspect-[4/3] bg-gradient-to-br from-charcoal-800 to-black rounded-2xl flex items-center justify-center">
+                <p className="text-gold-300 text-lg">[{area.name} Project Image]</p>
               </div>
             </div>
           </div>
@@ -197,17 +197,17 @@ export default async function AreaPage({ params }: Props) {
       </section>
 
       {/* Local Services */}
-      <section className="py-24 px-6 bg-zinc-900">
+      <section className="py-24 px-6 bg-charcoal-800">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Services</p>
+            <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3">Our Services</p>
             <h2 className="text-4xl font-bold text-white mb-6">What We Offer in {area.name}</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             {area.services.map((service) => (
               <div key={service} className="flex items-center gap-4 p-6 bg-white/5 rounded-xl border border-white/10">
-                <span className="text-amber-500 text-2xl">✓</span>
+                <span className="text-gold-500 text-2xl">✓</span>
                 <span className="text-white font-medium text-lg">{service}</span>
               </div>
             ))}
@@ -220,10 +220,10 @@ export default async function AreaPage({ params }: Props) {
                 href={service.href}
                 className="p-6 bg-white/5 rounded-xl border border-white/10 text-center hover:shadow-lg transition-shadow group"
               >
-                <h3 className="font-bold text-white group-hover:text-amber-400 transition-colors">
+                <h3 className="font-bold text-white group-hover:text-gold-400 transition-colors">
                   {service.name}
                 </h3>
-                <p className="text-amber-400 text-sm mt-2">Learn more →</p>
+                <p className="text-gold-400 text-sm mt-2">Learn more →</p>
               </Link>
             ))}
           </div>
@@ -232,30 +232,30 @@ export default async function AreaPage({ params }: Props) {
 
       {/* Testimonial */}
       {area.testimonial && (
-        <section className="py-24 px-6 bg-black">
+        <section className="py-24 px-6 bg-charcoal-900">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="text-yellow-400 text-2xl mb-6">★★★★★</div>
+            <div className="text-gold-400 text-2xl mb-6">★★★★★</div>
             <blockquote className="text-2xl md:text-3xl text-white font-light leading-relaxed mb-8">
               &ldquo;{area.testimonial.text}&rdquo;
             </blockquote>
-            <p className="text-amber-400 font-medium">{area.testimonial.name}</p>
+            <p className="text-gold-400 font-medium">{area.testimonial.name}</p>
           </div>
         </section>
       )}
 
       {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
+      <section className="py-24 px-6 bg-gradient-to-br from-charcoal-800 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
             Ready to Transform Your {area.name} Property?
           </h2>
-          <p className="text-xl text-gray-300 mb-10">
+          <p className="text-xl text-stone-300 mb-10">
             Contact us today for a free, no-obligation consultation and quote.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/contact"
-              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
+              className="px-10 py-4 bg-gold-500 hover:bg-gold-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
             >
               Get a Free Quote
             </Link>
@@ -270,9 +270,9 @@ export default async function AreaPage({ params }: Props) {
       </section>
 
       {/* Other Areas */}
-      <section className="py-16 px-6 bg-zinc-900">
+      <section className="py-16 px-6 bg-charcoal-800">
         <div className="max-w-7xl mx-auto text-center">
-          <p className="text-gray-400 mb-6">We also serve nearby areas:</p>
+          <p className="text-stone-400 mb-6">We also serve nearby areas:</p>
           <div className="flex flex-wrap justify-center gap-3">
             {Object.entries(areaData)
               .filter(([slug]) => slug !== areaSlug)
@@ -281,14 +281,14 @@ export default async function AreaPage({ params }: Props) {
                 <Link
                   key={slug}
                   href={`/areas/${slug}`}
-                  className="px-4 py-2 bg-white/5 border border-white/10 rounded-full hover:border-amber-500/30 hover:text-amber-400 transition-all duration-300 text-sm text-gray-300"
+                  className="px-4 py-2 bg-white/5 border border-white/10 rounded-full hover:border-gold-500/30 hover:text-gold-400 transition-all duration-300 text-sm text-stone-300"
                 >
                   {data.name}
                 </Link>
               ))}
             <Link
               href="/areas"
-              className="px-4 py-2 bg-amber-500 text-black rounded-full hover:bg-amber-600 transition-all duration-300 text-sm"
+              className="px-4 py-2 bg-gold-500 text-black rounded-full hover:bg-gold-600 transition-all duration-300 text-sm"
             >
               View all areas →
             </Link>

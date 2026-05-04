@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -77,48 +77,48 @@ const regions = [
 
 export default function AreasPage() {
   return (
-    <div className="min-h-screen bg-black pt-20">
+    <div className="min-h-screen bg-charcoal-900 pt-20">
       {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
+      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-charcoal-800 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">Covering The South of England</p>
+          <p className="text-gold-400 font-semibold tracking-widest uppercase mb-4">Covering The South of England</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Resin Driveways Across London & The South
           </h1>
-          <p className="text-xl text-gray-300 leading-relaxed">
+          <p className="text-xl text-stone-300 leading-relaxed">
             South England&apos;s leading resin driveway specialists. Serving London, Surrey, Berkshire, Kent, Essex, Hertfordshire and all surrounding areas.
           </p>
         </div>
       </section>
 
       {/* Stats Section */}
-      <section className="py-12 px-6 bg-zinc-900 border-y border-white/10">
+      <section className="py-12 px-6 bg-charcoal-800 border-y border-white/10">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
-            <div className="text-4xl font-bold text-amber-400">6</div>
-            <div className="text-gray-400">Counties Covered</div>
+            <div className="text-4xl font-bold text-gold-400">6</div>
+            <div className="text-stone-400">Counties Covered</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-amber-400">36+</div>
-            <div className="text-gray-400">Areas Served</div>
+            <div className="text-4xl font-bold text-gold-400">36+</div>
+            <div className="text-stone-400">Areas Served</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-amber-400">500+</div>
-            <div className="text-gray-400">Projects Completed</div>
+            <div className="text-4xl font-bold text-gold-400">500+</div>
+            <div className="text-stone-400">Projects Completed</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-amber-400">10yr</div>
-            <div className="text-gray-400">Guarantee</div>
+            <div className="text-4xl font-bold text-gold-400">10yr</div>
+            <div className="text-stone-400">Guarantee</div>
           </div>
         </div>
       </section>
 
       {/* Regions Grid */}
       {regions.map((regionData) => (
-        <section key={regionData.region} className="py-16 px-6 odd:bg-zinc-900/50">
+        <section key={regionData.region} className="py-16 px-6 odd:bg-charcoal-800/50">
           <div className="max-w-7xl mx-auto">
             <h2 className="text-3xl font-bold text-white mb-8 flex items-center gap-3">
-              <span className="w-2 h-8 bg-amber-500 rounded-full"></span>
+              <span className="w-2 h-8 bg-gold-500 rounded-full"></span>
               {regionData.region}
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -126,18 +126,18 @@ export default function AreasPage() {
                 <Link
                   key={area.slug}
                   href={`/areas/${area.slug}`}
-                  className="group p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/5 transition-all duration-300 hover:border-amber-500/30 hover:shadow-lg"
+                  className="group p-6 bg-white/5 rounded-2xl border border-white/10 hover:bg-white/5 transition-all duration-300 hover:border-gold-500/30 hover:shadow-lg"
                 >
                   <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">
+                    <h3 className="text-xl font-bold text-white group-hover:text-gold-400 transition-colors">
                       {area.name}
                     </h3>
-                    <span className="text-xs bg-amber-500/20 text-amber-400 px-2 py-1 rounded-full whitespace-nowrap">
+                    <span className="text-xs bg-gold-500/20 text-gold-400 px-2 py-1 rounded-full whitespace-nowrap">
                       {area.highlight}
                     </span>
                   </div>
-                  <p className="text-gray-400 text-sm leading-relaxed mb-3">{area.description}</p>
-                  <span className="text-amber-400 font-semibold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all">
+                  <p className="text-stone-400 text-sm leading-relaxed mb-3">{area.description}</p>
+                  <span className="text-gold-400 font-semibold text-sm inline-flex items-center gap-2 group-hover:gap-3 transition-all">
                     Get a free quote <span>→</span>
                   </span>
                 </Link>
@@ -147,58 +147,6 @@ export default function AreasPage() {
         </section>
       ))}
 
-      {/* SEO Content Section */}
-      <section className="py-24 px-6 bg-black">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-white mb-8 text-center">
-            Why Choose Us for Your Resin Driveway?
-          </h2>
-          <div className="prose prose-lg max-w-none text-gray-400">
-            <p>
-              Halls Landscape Construction is the South of England&apos;s premier resin bound driveway specialist. 
-              As approved Vuba installers, we use only the highest quality UV-stable resin systems to create 
-              stunning, long-lasting driveways across London, Surrey, Berkshire, Kent, Essex, and Hertfordshire.
-            </p>
-            <p>
-              Whether you&apos;re in central London, the Surrey Hills, the Berkshire countryside, or anywhere 
-              in between, our experienced team delivers exceptional results. We handle everything from initial 
-              consultation to final installation, including full excavation, sub-base preparation, and premium 
-              Vuba resin application.
-            </p>
-            <p>
-              Every project comes with our comprehensive 10-year guarantee, giving you complete peace of mind. 
-              We&apos;ve completed over 500 projects across the South of England, transforming driveways, 
-              patios, and pathways with our beautiful, durable resin bound surfaces.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl font-bold text-white mb-6">
-            Ready for Your New Resin Driveway?
-          </h2>
-          <p className="text-xl text-gray-300 mb-10">
-            Get a free, no-obligation quote for your property anywhere in London and the South of England.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              href="/contact"
-              className="px-10 py-4 bg-amber-500 hover:bg-amber-600 text-black font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
-            >
-              Get Your Free Quote
-            </Link>
-            <a
-              href="tel:07760534801"
-              className="px-10 py-4 border-2 border-white/30 text-white hover:bg-white/10 font-semibold rounded-full transition-all duration-300 text-lg"
-            >
-              Call: 07760 534801
-            </a>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

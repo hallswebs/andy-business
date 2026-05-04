@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Link from "next/link";
@@ -51,7 +51,7 @@ export default function ResinEstimateBubble() {
       {/* Floating Bubble Button */}
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 bg-amber-500 hover:bg-amber-600 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-105 flex items-center gap-2"
+        className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-50 bg-gold-500 hover:bg-gold-600 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-105 flex items-center gap-2"
         aria-label="Get instant resin driveway estimate"
       >
         <div className="flex items-center gap-3">
@@ -64,7 +64,7 @@ export default function ResinEstimateBubble() {
 
       {/* Pulsing indicator */}
       <div className="fixed bottom-4 right-4 md:bottom-6 md:right-6 z-40 pointer-events-none">
-        <div className="w-14 h-14 bg-amber-500 rounded-full animate-ping opacity-30"></div>
+        <div className="w-14 h-14 bg-gold-500 rounded-full animate-ping opacity-30"></div>
       </div>
 
       {/* Modal Overlay */}
@@ -72,16 +72,16 @@ export default function ResinEstimateBubble() {
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
           {/* Backdrop */}
           <div 
-            className="absolute inset-0 bg-black/60 backdrop-blur-sm"
+            className="absolute inset-0 bg-charcoal-900/60 backdrop-blur-sm"
             onClick={closeModal}
           ></div>
 
           {/* Modal Content */}
-          <div className="relative bg-zinc-900 rounded-3xl shadow-2xl w-full max-w-lg mx-4 max-h-[85vh] overflow-y-auto border border-white/10">
+          <div className="relative bg-charcoal-800 rounded-3xl shadow-2xl w-full max-w-lg mx-4 max-h-[85vh] overflow-y-auto border border-white/10">
             {/* Close Button */}
             <button
               onClick={closeModal}
-              className="absolute top-4 right-4 p-2 text-gray-400 hover:text-gray-600 transition-colors z-10"
+              className="absolute top-4 right-4 p-2 text-stone-400 hover:text-stone-600 transition-colors z-10"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -89,11 +89,11 @@ export default function ResinEstimateBubble() {
             </button>
 
             {/* Header */}
-            <div className="bg-gradient-to-br from-amber-500 to-orange-500 p-6 rounded-t-3xl">
+            <div className="bg-gradient-to-br from-gold-500 to-orange-500 p-6 rounded-t-3xl">
               <h2 className="text-2xl font-bold text-white">
                 Instant Resin Driveway Quote
               </h2>
-              <p className="text-amber-100 mt-1">
+              <p className="text-gold-300 mt-1">
                 Full excavation & installation • London prices
               </p>
             </div>
@@ -114,8 +114,8 @@ export default function ResinEstimateBubble() {
                         onClick={() => setUseCustomArea(false)}
                         className={`flex-1 py-2 px-3 rounded-lg font-medium text-sm transition-all ${
                           !useCustomArea
-                            ? "bg-amber-500 text-black"
-                            : "bg-white/10 text-gray-400 hover:bg-white/20"
+                            ? "bg-gold-500 text-black"
+                            : "bg-white/10 text-stone-400 hover:bg-white/20"
                         }`}
                       >
                         Length × Width
@@ -124,8 +124,8 @@ export default function ResinEstimateBubble() {
                         onClick={() => setUseCustomArea(true)}
                         className={`flex-1 py-2 px-3 rounded-lg font-medium text-sm transition-all ${
                           useCustomArea
-                            ? "bg-amber-500 text-black"
-                            : "bg-white/10 text-gray-400 hover:bg-white/20"
+                            ? "bg-gold-500 text-black"
+                            : "bg-white/10 text-stone-400 hover:bg-white/20"
                         }`}
                       >
                         I Know My m²
@@ -135,7 +135,7 @@ export default function ResinEstimateBubble() {
                     {!useCustomArea ? (
                       <div className="grid grid-cols-2 gap-3">
                         <div>
-                          <label className="block text-sm font-medium text-gray-400 mb-1">
+                          <label className="block text-sm font-medium text-stone-400 mb-1">
                             Length (m)
                           </label>
                           <input
@@ -146,11 +146,11 @@ export default function ResinEstimateBubble() {
                             placeholder="e.g. 10"
                             min="0"
                             step="0.1"
-                            className="w-full px-4 py-3 bg-black border border-white/20 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
+                            className="w-full px-4 py-3 bg-charcoal-900 border border-white/20 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-gold-500 text-base text-white placeholder-stone-600"
                           />
                         </div>
                         <div>
-                          <label className="block text-sm font-medium text-gray-400 mb-1">
+                          <label className="block text-sm font-medium text-stone-400 mb-1">
                             Width (m)
                           </label>
                           <input
@@ -161,13 +161,13 @@ export default function ResinEstimateBubble() {
                             placeholder="e.g. 5"
                             min="0"
                             step="0.1"
-                            className="w-full px-4 py-3 bg-black border border-white/20 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
+                            className="w-full px-4 py-3 bg-charcoal-900 border border-white/20 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-gold-500 text-base text-white placeholder-stone-600"
                           />
                         </div>
                       </div>
                     ) : (
                       <div>
-                        <label className="block text-sm font-medium text-gray-400 mb-1">
+                        <label className="block text-sm font-medium text-stone-400 mb-1">
                           Total Area (m²)
                         </label>
                         <input
@@ -178,22 +178,22 @@ export default function ResinEstimateBubble() {
                           placeholder="e.g. 50"
                           min="0"
                           step="0.1"
-                          className="w-full px-4 py-3 bg-black border border-white/20 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 text-base text-white placeholder-gray-600"
+                          className="w-full px-4 py-3 bg-charcoal-900 border border-white/20 rounded-lg focus:ring-2 focus:ring-gold-500 focus:border-gold-500 text-base text-white placeholder-stone-600"
                         />
                       </div>
                     )}
 
                     {area > 0 && (
-                      <p className="mt-2 text-amber-400 font-semibold text-sm">
+                      <p className="mt-2 text-gold-400 font-semibold text-sm">
                         Total Area: {area.toFixed(1)} m²
                       </p>
                     )}
                   </div>
 
                   {/* What's Included */}
-                  <div className="bg-black/50 rounded-xl p-4 mb-6">
+                  <div className="bg-charcoal-900/50 rounded-xl p-4 mb-6">
                     <h4 className="font-semibold text-white mb-2">Full Excavation Includes:</h4>
-                    <ul className="text-sm text-gray-400 space-y-1">
+                    <ul className="text-sm text-stone-400 space-y-1">
                       <li>✓ Complete excavation & removal</li>
                       <li>✓ New MOT Type 1 sub-base</li>
                       <li>✓ Tarmac base layer</li>
@@ -209,8 +209,8 @@ export default function ResinEstimateBubble() {
                     disabled={area <= 0}
                     className={`w-full py-3 rounded-xl font-bold text-lg transition-all ${
                       area > 0
-                        ? "bg-amber-500 hover:bg-amber-400 text-black"
-                        : "bg-white/10 text-gray-600 cursor-not-allowed"
+                        ? "bg-gold-500 hover:bg-gold-400 text-black"
+                        : "bg-white/10 text-stone-600 cursor-not-allowed"
                     }`}
                   >
                     Calculate Estimate
@@ -219,33 +219,33 @@ export default function ResinEstimateBubble() {
               ) : (
                 /* Estimate Display */
                 <div className="text-center">
-                  <div className="bg-black rounded-2xl p-6 text-white mb-6 border border-white/10">
-                    <p className="text-amber-400 font-semibold text-sm uppercase tracking-wide mb-2">
+                  <div className="bg-charcoal-900 rounded-2xl p-6 text-white mb-6 border border-white/10">
+                    <p className="text-gold-400 font-semibold text-sm uppercase tracking-wide mb-2">
                       Your Estimate
                     </p>
                     <div className="text-2xl md:text-3xl font-bold mb-2">
                       £{lowEstimate.toLocaleString()} - £{highEstimate.toLocaleString()}
                     </div>
-                    <p className="text-gray-400 text-sm mb-3">Based on {area.toFixed(1)} m²</p>
+                    <p className="text-stone-400 text-sm mb-3">Based on {area.toFixed(1)} m²</p>
                     <div className="bg-white/10 rounded-lg p-2 text-xs">
-                      <p className="text-gray-300">Full installation inc. excavation, sub-base & 10yr guarantee</p>
+                      <p className="text-stone-300">Full installation inc. excavation, sub-base & 10yr guarantee</p>
                     </div>
                   </div>
 
-                  <p className="text-gray-500 text-xs mb-4">
+                  <p className="text-stone-500 text-xs mb-4">
                     Contact us now for your free, no-obligation quote.
                   </p>
 
                   <div className="space-y-3">
                     <Link
                       href="/contact"
-                      className="block w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-xl transition-all"
+                      className="block w-full py-3 bg-gold-500 hover:bg-gold-600 text-white font-semibold rounded-xl transition-all"
                     >
                       Get Accurate Quote
                     </Link>
                     <button
                       onClick={resetCalculator}
-                      className="w-full py-3 bg-white/10 hover:bg-white/20 text-gray-300 font-semibold rounded-xl transition-all"
+                      className="w-full py-3 bg-white/10 hover:bg-white/20 text-stone-300 font-semibold rounded-xl transition-all"
                     >
                       Calculate Again
                     </button>

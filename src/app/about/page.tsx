@@ -1,149 +1,164 @@
-import Link from "next/link";
+﻿import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Halls Landscape Construction Windsor",
-  description: "Learn about Halls Landscape Construction - your trusted partner for premium landscaping, resin driveways, and outdoor transformations in Windsor and surrounding areas.",
+  title: "Our Story | Halls Landscape Construction",
+  description: "Meet Andrew Hall — former British Airways Aircraft Maintenance Engineer turned master landscaper. Precision-led landscaping across London and the South East.",
 };
-
-const values = [
-  {
-    title: "Quality Craftsmanship",
-    description: "We never cut corners. Every project is completed to the highest standards using premium materials and time-tested techniques.",
-    icon: "⭐",
-  },
-  {
-    title: "Attention to Detail",
-    description: "From initial design to final finish, we obsess over the details that transform a good project into an exceptional one.",
-    icon: "🔍",
-  },
-  {
-    title: "Customer Focus",
-    description: "Your vision is our priority. We listen, advise, and work collaboratively to exceed your expectations.",
-    icon: "🤝",
-  },
-  {
-    title: "Reliability",
-    description: "We show up on time, communicate clearly, and deliver on our promises. No excuses, no surprises.",
-    icon: "✓",
-  },
-];
-
-const stats = [
-  { number: "15+", label: "Years Experience" },
-  { number: "500+", label: "Projects Completed" },
-  { number: "100%", label: "Satisfaction Rate" },
-  { number: "5.0", label: "Google Rating" },
-];
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-black pt-20">
-      {/* Hero Section */}
-      <section className="relative py-24 px-6 bg-gradient-to-br from-black via-zinc-900 to-black">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-4">About Us</p>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Crafting Outdoor Excellence Since 2010
+    <div className="min-h-screen bg-charcoal-900 pt-20">
+
+      {/* Hero */}
+      <section className="relative py-28 px-6 bg-gradient-to-br from-black via-charcoal-800 to-black overflow-hidden">
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-gold-500 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2" />
+        </div>
+        <div className="max-w-3xl mx-auto text-center relative z-10">
+          <p className="text-gold-400 font-semibold tracking-widest uppercase mb-4 text-sm">Our Story</p>
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+            Engineering Precision.<br className="hidden md:block" /> Landscaping Passion.
           </h1>
-          <p className="text-xl text-gray-300 leading-relaxed">
-            We&apos;re a family-run landscaping business dedicated to transforming outdoor spaces across Windsor and the Home Counties.
-          </p>
         </div>
       </section>
 
-      {/* Story Section */}
-      <section className="py-24 px-6">
+      {/* Section 1 — The Foundation */}
+      <section className="py-24 px-6 bg-charcoal-950">
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div>
-              <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Story</p>
-              <h2 className="text-4xl font-bold text-white mb-6">Built on Passion, Driven by Excellence</h2>
-              <div className="space-y-4 text-gray-400 leading-relaxed text-lg">
+              <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3 text-sm">The Foundation</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-snug">
+                From the Hangar<br />to the Driveway
+              </h2>
+              <div className="space-y-4 text-stone-400 leading-relaxed text-lg">
                 <p>
-                  Halls Landscape Construction began with a simple belief: that every home deserves an outdoor space that inspires. What started as a one-man operation has grown into a trusted team of skilled craftsmen, designers, and project managers.
+                  Andrew Hall spent years as a licenced <span className="text-white font-medium">Aircraft Maintenance Engineer at British Airways</span> — a role where precision isn&apos;t a preference, it&apos;s a requirement. Operating within one of the most rigorous quality-control environments in the world left a permanent mark on how he approaches every task.
                 </p>
                 <p>
-                  Over the years, we&apos;ve had the privilege of transforming hundreds of gardens, driveways, and outdoor spaces across some of the most prestigious properties in Windsor, Ascot, Virginia Water, and beyond.
-                </p>
-                <p>
-                  Our reputation is built on quality workmanship, honest pricing, and a genuine care for our clients. We treat every project—whether a small patio or a complete estate transformation—with the same dedication and attention to detail.
+                  In aviation, there is no margin for error. That environment doesn&apos;t just teach you skills — it rewires how you think. It makes cutting corners feel physically impossible.
                 </p>
               </div>
             </div>
             <div className="relative">
-              <div className="aspect-[4/3] bg-gradient-to-br from-zinc-800 to-black rounded-2xl flex items-center justify-center">
-                <p className="text-amber-300 text-lg">[Team Photo Placeholder]</p>
+              <div className="relative aspect-[3/4] rounded-2xl overflow-hidden">
+                <Image src="/Images/IMG_4761.jpeg" alt="Andrew Hall on site" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                <div className="absolute bottom-0 left-0 right-0 p-6">
+                  <p className="text-gold-400 text-xs tracking-widest uppercase font-semibold mb-1">Andrew Hall</p>
+                  <p className="text-white font-semibold">Founder &amp; Lead Craftsman</p>
+                </div>
+              </div>
+              <div className="absolute -bottom-5 -left-5 bg-charcoal-800 border border-gold-500/30 rounded-xl p-4 shadow-2xl">
+                <p className="text-gold-400 text-2xl font-bold">10+</p>
+                <p className="text-stone-400 text-xs font-medium">Years in Landscaping</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Stats Section */}
-      <section className="py-16 px-6 bg-zinc-900">
+      {/* Section 2 — The Leap */}
+      <section className="py-24 px-6 bg-charcoal-900">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <p className="text-5xl font-bold text-amber-400 mb-2">{stat.number}</p>
-                <p className="text-gray-400 font-medium">{stat.label}</p>
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="grid grid-cols-2 gap-3 order-2 lg:order-1">
+              <div className="relative aspect-square rounded-xl overflow-hidden">
+                <Image src="/Images/IMG_3290.jpeg" alt="Team working on project" fill className="object-cover" sizes="25vw" />
+              </div>
+              <div className="relative aspect-square rounded-xl overflow-hidden mt-8">
+                <Image src="/Images/gerards cross.jpg" alt="Resin driveway installation" fill className="object-cover" sizes="25vw" />
+              </div>
+              <div className="relative aspect-square rounded-xl overflow-hidden">
+                <Image src="/Images/IMG_5454.jpeg" alt="Landscaping in progress" fill className="object-cover" sizes="25vw" />
+              </div>
+              <div className="relative aspect-square rounded-xl overflow-hidden mt-8">
+                <Image src="/Images/IMG_2494.jpeg" alt="Finished driveway project" fill className="object-cover" sizes="25vw" />
+              </div>
+            </div>
+            <div className="order-1 lg:order-2">
+              <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3 text-sm">The Leap</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-snug">
+                A Career Built<br />Outdoors
+              </h2>
+              <div className="space-y-4 text-stone-400 leading-relaxed text-lg">
+                <p>
+                  The move from British Airways to landscaping was a pursuit of permanence. Aviation gave Andrew the discipline; landscaping gave him the canvas. He applied the same rigour to understanding materials — why some resin driveways fail within five years, what sub-base preparation truly means for long-term performance.
+                </p>
+                <p>
+                  Clients noticed the difference immediately. A thoroughness in preparation, a confidence that came from someone who understood why every step mattered. Word spread — not through advertising, but through results.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 3 — The Ethos */}
+      <section className="py-24 px-6 bg-charcoal-950">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+              <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3 text-sm">The Ethos</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-snug">
+                Excellence Set<br />in Stone
+              </h2>
+              <div className="space-y-4 text-stone-400 leading-relaxed text-lg">
+                <p>
+                  Halls operates with no subcontractors. Every project is delivered by the Halls team — from first survey to final sweep. Andrew is on-site for every job, holding the same standard he kept at British Airways, where signing something off meant staking your licence on it.
+                </p>
+                <p>
+                  The philosophy has never changed: prepare the groundwork properly, use the right materials, and build something that performs as well in ten years as it does the day it&apos;s completed.
+                </p>
+              </div>
+              <div className="mt-8 grid grid-cols-2 gap-3">
+                {[
+                  { label: "No Subcontractors", desc: "Our team, every project." },
+                  { label: "Aerospace Mindset", desc: "Trained where errors cost lives." },
+                  { label: "Premium Materials", desc: "UV-stable resins. Sourced aggregates." },
+                  { label: "10-Year Guarantee", desc: "We stand behind our work." },
+                ].map((p) => (
+                  <div key={p.label} className="border border-white/10 rounded-xl p-4 hover:border-gold-500/30 transition-colors duration-300">
+                    <p className="text-white font-semibold text-sm mb-1">{p.label}</p>
+                    <p className="text-stone-500 text-xs">{p.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="relative">
+              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
+                <Image src="/Images/resin drive gerrards x.jpg" alt="Halls team on site" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+              </div>
+              <div className="absolute -top-5 -right-5 bg-charcoal-800 border border-gold-500/30 rounded-xl p-4 shadow-2xl">
+                <p className="text-gold-400 text-2xl font-bold">500+</p>
+                <p className="text-stone-400 text-xs font-medium">Projects Completed</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section className="py-16 px-6 bg-charcoal-800 border-y border-white/10">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            {[
+              { value: "500+", label: "Projects Completed" },
+              { value: "10+", label: "Years in Business" },
+              { value: "10yr", label: "Workmanship Guarantee" },
+              { value: "£5m", label: "Public Liability Cover" },
+            ].map((s) => (
+              <div key={s.label}>
+                <p className="text-4xl md:text-5xl font-bold text-gold-400 mb-2">{s.value}</p>
+                <p className="text-stone-400 font-medium text-sm">{s.label}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Values Section */}
-      <section className="py-24 px-6">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-16">
-            <p className="text-amber-400 font-semibold tracking-widest uppercase mb-3">Our Values</p>
-            <h2 className="text-4xl font-bold text-white mb-6">What Sets Us Apart</h2>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {values.map((value) => (
-              <div key={value.title} className="text-center p-8">
-                <div className="text-5xl mb-6">{value.icon}</div>
-                <h3 className="text-xl font-bold text-white mb-3">{value.title}</h3>
-                <p className="text-gray-400 leading-relaxed">{value.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Accreditations */}
-      <section className="py-16 px-6 bg-zinc-900">
-        <div className="max-w-7xl mx-auto text-center">
-          <p className="text-amber-400 font-semibold tracking-widest uppercase mb-6">Trusted & Accredited</p>
-          <div className="flex flex-wrap justify-center gap-12 items-center">
-            <div className="text-gray-400 text-lg font-medium">✓ Checkatrade Approved</div>
-            <div className="text-gray-400 text-lg font-medium">✓ Marshalls Register</div>
-            <div className="text-gray-400 text-lg font-medium">✓ Fully Insured</div>
-            <div className="text-gray-400 text-lg font-medium">✓ 5 Star Google Rating</div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Ready to Start Your Project?
-          </h2>
-          <p className="text-xl text-gray-300 mb-10">
-            Let&apos;s discuss your vision and create something extraordinary together.
-          </p>
-          <Link
-            href="/contact"
-            className="inline-block px-10 py-4 bg-amber-500 hover:bg-amber-600 text-white font-semibold rounded-full transition-all duration-300 transform hover:scale-105 text-lg"
-          >
-            Get in Touch
-          </Link>
-        </div>
-      </section>
     </div>
   );
 }

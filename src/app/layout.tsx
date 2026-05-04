@@ -1,9 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { Playfair_Display, Inter } from "next/font/google";
+import { Playfair_Display, Inter, Cinzel } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import ResinEstimateBubble from "@/components/ResinEstimateBubble";
 import StickyMobileCall from "@/components/StickyMobileCall";
 
 const playfair = Playfair_Display({
@@ -15,6 +14,13 @@ const playfair = Playfair_Display({
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const cinzel = Cinzel({
+  variable: "--font-cinzel",
+  subsets: ["latin"],
+  weight: ["400", "600", "700", "800", "900"],
   display: "swap",
 });
 
@@ -144,12 +150,11 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${playfair.variable} ${inter.variable} font-sans antialiased`}
+        className={`${playfair.variable} ${inter.variable} ${cinzel.variable} font-sans antialiased`}
       >
         <Header />
         {children}
         <Footer />
-        <ResinEstimateBubble />
         <StickyMobileCall />
       </body>
     </html>

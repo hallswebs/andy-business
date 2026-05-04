@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, useRef } from "react";
 import Image from "next/image";
@@ -79,49 +79,49 @@ export default function DriveAnalyzer() {
 
   const getConditionColor = (score: number) => {
     if (score >= 7) return "text-green-500";
-    if (score >= 4) return "text-amber-500";
+    if (score >= 4) return "text-gold-500";
     return "text-red-500";
   };
 
   return (
-    <section className="py-24 px-6 bg-gradient-to-br from-zinc-900 to-black">
+    <section className="py-24 px-6 bg-gradient-to-br from-charcoal-800 to-black">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-amber-500/20 text-amber-400 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 bg-gold-500/20 text-gold-400 px-4 py-2 rounded-full text-sm font-semibold mb-4">
             <span className="relative flex h-3 w-3">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-3 w-3 bg-gold-500"></span>
             </span>
             AI-Powered
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Driveway Analyzer
           </h2>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+          <p className="text-stone-400 text-lg max-w-2xl mx-auto">
             Upload a photo of your driveway and our AI will analyze its condition, 
             estimate size, and provide a personalized quote.
           </p>
         </div>
 
-        <div className="bg-zinc-900 rounded-3xl shadow-2xl p-6 md:p-12">
+        <div className="bg-charcoal-800 rounded-3xl shadow-2xl p-6 md:p-12">
           {!analysis ? (
             <>
               {/* Upload Area */}
               <div className="mb-6">
                 {!image ? (
                   <label className="block cursor-pointer">
-                    <div className="border-2 border-dashed border-white/20 rounded-2xl p-8 md:p-12 text-center hover:border-amber-500 active:border-amber-500 transition-colors bg-black/50">
+                    <div className="border-2 border-dashed border-white/20 rounded-2xl p-8 md:p-12 text-center hover:border-gold-500 active:border-gold-500 transition-colors bg-charcoal-900/50">
                       <div className="text-5xl md:text-6xl mb-4">📸</div>
                       <h3 className="text-lg md:text-xl font-bold text-white mb-2">
                         Upload Your Driveway Photo
                       </h3>
-                      <p className="text-gray-400 mb-4 text-sm md:text-base">
+                      <p className="text-stone-400 mb-4 text-sm md:text-base">
                         Take a clear photo showing the full driveway
                       </p>
-                      <span className="inline-block px-6 py-3 bg-amber-500 hover:bg-amber-600 active:bg-amber-600 text-white font-semibold rounded-full transition-all text-base">
+                      <span className="inline-block px-6 py-3 bg-gold-500 hover:bg-gold-600 active:bg-gold-600 text-white font-semibold rounded-full transition-all text-base">
                         Take or Choose Photo
                       </span>
-                      <p className="text-xs md:text-sm text-gray-400 mt-3">
+                      <p className="text-xs md:text-sm text-stone-400 mt-3">
                         JPG, PNG up to 10MB
                       </p>
                     </div>
@@ -145,7 +145,7 @@ export default function DriveAnalyzer() {
                     </div>
                     <button
                       onClick={resetAnalyzer}
-                      className="absolute top-4 right-4 p-2 bg-black/50 hover:bg-black/70 text-white rounded-full transition-colors"
+                      className="absolute top-4 right-4 p-2 bg-charcoal-900/50 hover:bg-charcoal-900/70 text-white rounded-full transition-colors"
                     >
                       <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
@@ -168,8 +168,8 @@ export default function DriveAnalyzer() {
                   disabled={isAnalyzing}
                   className={`w-full py-4 rounded-xl font-bold text-base md:text-lg transition-all ${
                     isAnalyzing
-                      ? "bg-white/10 text-gray-500 cursor-not-allowed"
-                      : "bg-amber-500 hover:bg-amber-600 active:bg-amber-600 text-white"
+                      ? "bg-white/10 text-stone-500 cursor-not-allowed"
+                      : "bg-gold-500 hover:bg-gold-600 active:bg-gold-600 text-white"
                   }`}
                 >
                   {isAnalyzing ? (
@@ -187,9 +187,9 @@ export default function DriveAnalyzer() {
               )}
 
               {/* Tips */}
-              <div className="mt-8 p-6 bg-black/50 rounded-xl">
+              <div className="mt-8 p-6 bg-charcoal-900/50 rounded-xl">
                 <h4 className="font-semibold text-white mb-3">📷 Tips for best results:</h4>
-                <ul className="text-sm text-gray-400 space-y-2">
+                <ul className="text-sm text-stone-400 space-y-2">
                   <li>• Take photo in good daylight</li>
                   <li>• Capture the entire driveway area</li>
                   <li>• Include edges and boundaries if possible</li>
@@ -214,18 +214,18 @@ export default function DriveAnalyzer() {
                   <h3 className="text-2xl font-bold text-white mb-2">
                     AI Analysis Complete
                   </h3>
-                  <p className="text-gray-400">{analysis.currentCondition}</p>
+                  <p className="text-stone-400">{analysis.currentCondition}</p>
                 </div>
               </div>
 
               {/* Stats Grid */}
               <div className="grid md:grid-cols-3 gap-4 mb-8">
-                <div className="bg-gradient-to-br from-amber-500/10 to-orange-500/10 rounded-xl p-6 text-center">
-                  <p className="text-sm text-amber-400 font-medium mb-1">Estimated Size</p>
+                <div className="bg-gradient-to-br from-gold-500/10 to-orange-500/10 rounded-xl p-6 text-center">
+                  <p className="text-sm text-gold-400 font-medium mb-1">Estimated Size</p>
                   <p className="text-3xl font-bold text-white">{analysis.estimatedSize}</p>
                 </div>
                 <div className="bg-gradient-to-br from-white/10 to-white/5 rounded-xl p-6 text-center">
-                  <p className="text-sm text-gray-400 font-medium mb-1">Condition Score</p>
+                  <p className="text-sm text-stone-400 font-medium mb-1">Condition Score</p>
                   <p className={`text-3xl font-bold ${getConditionColor(analysis.conditionScore)}`}>
                     {analysis.conditionScore}/10
                   </p>
@@ -237,19 +237,19 @@ export default function DriveAnalyzer() {
               </div>
 
               {/* Preparation Needed */}
-              <div className="mb-6 p-6 bg-black/50 rounded-xl">
+              <div className="mb-6 p-6 bg-charcoal-900/50 rounded-xl">
                 <h4 className="font-bold text-white mb-2">🔧 Preparation Needed</h4>
-                <p className="text-gray-400">{analysis.preparationNeeded}</p>
+                <p className="text-stone-400">{analysis.preparationNeeded}</p>
               </div>
 
               {/* Recommended Colours */}
-              <div className="mb-6 p-6 bg-black/50 rounded-xl">
+              <div className="mb-6 p-6 bg-charcoal-900/50 rounded-xl">
                 <h4 className="font-bold text-white mb-3">🎨 Recommended Colours</h4>
                 <div className="flex flex-wrap gap-2">
                   {analysis.recommendedColours.map((colour, i) => (
                     <span
                       key={i}
-                      className="px-4 py-2 bg-white/5 border border-white/10 rounded-full text-gray-300 font-medium"
+                      className="px-4 py-2 bg-white/5 border border-white/10 rounded-full text-stone-300 font-medium"
                     >
                       {colour}
                     </span>
@@ -259,9 +259,9 @@ export default function DriveAnalyzer() {
 
               {/* Notes */}
               {analysis.notes && (
-                <div className="mb-8 p-6 bg-amber-500/10 border border-amber-500/20 rounded-xl">
-                  <h4 className="font-bold text-amber-400 mb-2">💡 Expert Notes</h4>
-                  <p className="text-amber-300">{analysis.notes}</p>
+                <div className="mb-8 p-6 bg-gold-500/10 border border-gold-500/20 rounded-xl">
+                  <h4 className="font-bold text-gold-400 mb-2">💡 Expert Notes</h4>
+                  <p className="text-gold-300">{analysis.notes}</p>
                 </div>
               )}
 
@@ -269,7 +269,7 @@ export default function DriveAnalyzer() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
                   href="/contact"
-                  className="flex-1 py-4 bg-amber-500 hover:bg-amber-600 text-white font-bold text-lg rounded-xl transition-all text-center"
+                  className="flex-1 py-4 bg-gold-500 hover:bg-gold-600 text-white font-bold text-lg rounded-xl transition-all text-center"
                 >
                   Book Free Site Visit
                 </Link>
@@ -283,7 +283,7 @@ export default function DriveAnalyzer() {
 
               <button
                 onClick={resetAnalyzer}
-                className="w-full mt-4 py-3 text-gray-500 hover:text-gray-300 font-medium transition-colors"
+                className="w-full mt-4 py-3 text-stone-500 hover:text-stone-300 font-medium transition-colors"
               >
                 ← Analyze Another Driveway
               </button>
