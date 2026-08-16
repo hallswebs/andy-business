@@ -29,7 +29,7 @@ Sends everything you've changed to the real website.
 
 - It shows you which files changed.
 - It asks what you changed — type a few words, e.g. *"added new Windsor photos"*.
-- Roughly 1–2 minutes later it's live on hallslandscape.co.uk.
+- Roughly 1–2 minutes later it's live on www.hallslc.com.
 
 ### 3️⃣ `3-UNDO-MY-CHANGES.bat` — *"I've broken it"*
 
@@ -128,7 +128,7 @@ GitHub  (stores every version, forever)
         ↓
 Vercel  (builds it and puts it online, ~1-2 min)
         ↓
-hallslandscape.co.uk
+www.hallslc.com
 ```
 
 ---

@@ -107,7 +107,7 @@ git push
 |---------|-----|
 | GitHub Repo | https://github.com/hallswebs/andy-business |
 | Vercel Dashboard | https://vercel.com/dashboard |
-| Live Site | https://hallslandscape.co.uk |
+| Live Site | https://www.hallslc.com |
 | Local Dev | http://localhost:3000 |
 
 ---

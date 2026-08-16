@@ -58,7 +58,7 @@ if errorlevel 1 (
 echo.
 echo  ==========================================================
 echo    DONE! Your changes are live in about 1-2 minutes.
-echo    Check: https://hallslandscape.co.uk
+echo    Check: https://www.hallslc.com
 echo  ==========================================================
 echo.
 pause
