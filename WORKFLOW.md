@@ -1,5 +1,8 @@
 # Andy's Business - Project Workflow Guide
 
+> **Andy — you don't need this file.** Read `ANDY-START-HERE.md` instead.
+> This one is the technical reference for Matthew.
+
 ## 🔗 The Website Chain
 
 ```
@@ -51,10 +54,19 @@ andy-business/
 │       └── favicon.ico     ← Browser tab icon
 ├── public/                  ← Static assets (images, etc.)
 ├── package.json            ← Dependencies & scripts
-├── tailwind.config.ts      ← Tailwind CSS configuration
+├── postcss.config.mjs      ← Tailwind v4 is wired in here (no tailwind.config.ts)
 ├── tsconfig.json           ← TypeScript configuration
 └── next.config.ts          ← Next.js configuration
 ```
+
+## 🔑 Environment variables
+
+Copy `.env.example` → `.env.local` for local dev. The same keys must also be set
+in **Vercel → Project → Settings → Environment Variables** for the live site.
+
+| Key | Used by | Required? |
+|-----|---------|-----------|
+| `GEMINI_API_KEY` | `/api/analyze-driveway` (AI photo tool) | Only for that feature |
 
 ---
 
@@ -93,8 +105,9 @@ git push
 
 | Service | URL |
 |---------|-----|
-| GitHub Repo | https://github.com/Thantea149/andy-buisness |
+| GitHub Repo | https://github.com/hallswebs/andy-business |
 | Vercel Dashboard | https://vercel.com/dashboard |
+| Live Site | https://hallslandscape.co.uk |
 | Local Dev | http://localhost:3000 |
 
 ---
