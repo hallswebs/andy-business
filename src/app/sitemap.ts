@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const SITE = "https://hallslandscape.co.uk";
+const SITE = "https://www.hallslc.com";
 
 // Keep this list in step with the folders in src/app.
 // If you add a new page, add its address here too so Google finds it.

@@ -31,7 +31,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hallslandscape.co.uk"),
+  metadataBase: new URL("https://www.hallslc.com"),
   title: "Resin Driveways London & South England | Halls Landscape Construction",
   description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects completed. Premium resin-bound driveways, landscaping & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes, 10-year guarantee.",
   keywords: ["resin driveways", "resin bound driveways", "driveway installers London", "resin driveway cost", "landscaping London", "artificial grass", "driveway contractors Surrey", "resin paving", "driveway specialists"],
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    url: "https://hallslandscape.co.uk",
+    url: "https://www.hallslc.com",
     siteName: "Halls Landscape Construction",
     title: "Resin Driveways London & South England | Halls Landscape Construction",
     description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects. Premium resin-bound driveways, landscaping & artificial grass. Free quotes, 10-year guarantee.",
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     apple: "/Images/logo.jpg",
   },
   alternates: {
-    canonical: "https://hallslandscape.co.uk",
+    canonical: "https://www.hallslc.com",
   },
 };
 
@@ -76,14 +76,14 @@ const structuredData = {
   "@graph": [
     {
       "@type": "LocalBusiness",
-      "@id": "https://hallslandscape.co.uk/#organization",
+      "@id": "https://www.hallslc.com/#organization",
       "name": "Halls Landscape Construction",
       "description": "South England's premier resin driveway installers with 10+ years experience",
-      "url": "https://hallslandscape.co.uk",
+      "url": "https://www.hallslc.com",
       "telephone": "+447760534801",
-      "email": "info@hallslandscape.co.uk",
-      "logo": "https://hallslandscape.co.uk/Images/logo.jpg",
-      "image": "https://hallslandscape.co.uk/Images/resin%20drive%20gerrards%20x.jpg",
+      "email": "hallslandscape@icloud.com",
+      "logo": "https://www.hallslc.com/Images/logo.jpg",
+      "image": "https://www.hallslc.com/Images/resin%20drive%20gerrards%20x.jpg",
       "priceRange": "££-£££",
       "address": {
         "@type": "PostalAddress",
@@ -128,10 +128,10 @@ const structuredData = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://hallslandscape.co.uk/#website",
-      "url": "https://hallslandscape.co.uk",
+      "@id": "https://www.hallslc.com/#website",
+      "url": "https://www.hallslc.com",
       "name": "Halls Landscape Construction",
-      "publisher": { "@id": "https://hallslandscape.co.uk/#organization" }
+      "publisher": { "@id": "https://www.hallslc.com/#organization" }
     }
   ]
 };
