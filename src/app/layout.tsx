@@ -32,9 +32,9 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hallslc.com"),
-  title: "Resin Driveways London & South England | Halls Landscape Construction",
-  description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects completed. Premium resin-bound driveways, landscaping & artificial grass across London, Surrey, Berkshire, Kent, Essex & Hertfordshire. Free quotes, 10-year guarantee.",
-  keywords: ["resin driveways", "resin bound driveways", "driveway installers London", "resin driveway cost", "landscaping London", "artificial grass", "driveway contractors Surrey", "resin paving", "driveway specialists"],
+  title: "Resin Driveways in West London, Surrey & Berkshire | Halls Landscape Construction",
+  description: "Resin driveway specialists covering West London, Surrey and Berkshire. Resin-bound driveways, landscaping, fencing and artificial grass, laid with genuine Vuba resin. Free no-obligation quotes and a 10-year guarantee.",
+  keywords: ["resin driveways", "resin bound driveways", "resin driveway West London", "resin driveway Surrey", "resin driveway Berkshire", "resin driveway cost", "driveway installers Windsor", "driveway contractors Ascot", "artificial grass", "resin paving"],
   authors: [{ name: "Halls Landscape Construction" }],
   creator: "Halls Landscape Construction",
   publisher: "Halls Landscape Construction",
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
     locale: "en_GB",
     url: "https://www.hallslc.com",
     siteName: "Halls Landscape Construction",
-    title: "Resin Driveways London & South England | Halls Landscape Construction",
-    description: "South England's premier resin driveway installers. 10+ years experience, 500+ projects. Premium resin-bound driveways, landscaping & artificial grass. Free quotes, 10-year guarantee.",
+    title: "Resin Driveways in West London, Surrey & Berkshire | Halls Landscape Construction",
+    description: "Resin driveway specialists covering West London, Surrey and Berkshire. Laid with genuine Vuba resin. Free no-obligation quotes and a 10-year guarantee.",
     images: [
       {
         url: "/Images/resin%20drive%20gerrards%20x.jpg",
@@ -57,8 +57,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Resin Driveways London & South England | Halls Landscape Construction",
-    description: "South England's premier resin driveway installers. Free quotes, 10-year guarantee.",
+    title: "Resin Driveways in West London, Surrey & Berkshire | Halls Landscape Construction",
+    description: "Resin driveway specialists covering West London, Surrey and Berkshire. Free quotes, 10-year guarantee.",
     images: ["/Images/resin%20drive%20gerrards%20x.jpg"],
   },
   icons: {
@@ -78,7 +78,7 @@ const structuredData = {
       "@type": "LocalBusiness",
       "@id": "https://www.hallslc.com/#organization",
       "name": "Halls Landscape Construction",
-      "description": "South England's premier resin driveway installers with 10+ years experience",
+      "description": "Resin driveway specialists covering West London, Surrey and Berkshire",
       "url": "https://www.hallslc.com",
       "telephone": "+447760534801",
       "email": "hallslandscape@icloud.com",
@@ -97,12 +97,9 @@ const structuredData = {
         "longitude": "-0.1278"
       },
       "areaServed": [
-        { "@type": "City", "name": "London" },
+        { "@type": "AdministrativeArea", "name": "West London" },
         { "@type": "AdministrativeArea", "name": "Surrey" },
-        { "@type": "AdministrativeArea", "name": "Berkshire" },
-        { "@type": "AdministrativeArea", "name": "Kent" },
-        { "@type": "AdministrativeArea", "name": "Essex" },
-        { "@type": "AdministrativeArea", "name": "Hertfordshire" }
+        { "@type": "AdministrativeArea", "name": "Berkshire" }
       ],
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",

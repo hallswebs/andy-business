@@ -103,8 +103,8 @@ export default function AreasPage() {
             <div className="text-stone-400">Areas Served</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-gold-400">500+</div>
-            <div className="text-stone-400">Projects Completed</div>
+            <div className="text-4xl font-bold text-gold-400">Vuba</div>
+            <div className="text-stone-400">Approved Resin</div>
           </div>
           <div>
             <div className="text-4xl font-bold text-gold-400">10yr</div>

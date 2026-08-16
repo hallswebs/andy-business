@@ -108,8 +108,25 @@ export default function HeroWithCalculator() {
             Excellence.<br className="hidden sm:block" /> Set in Stone.
           </h1>
           <p className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
-            Premium resin driveways, bespoke landscaping, fencing & artificial grass — transforming outdoor spaces across London &amp; the South East.
+            Premium resin driveways, bespoke landscaping, fencing &amp; artificial grass — transforming outdoor spaces across West London, Surrey &amp; Berkshire.
           </p>
+
+          {/* Primary calls to action. Without these the calculator below can
+              never be opened, and the hero gives the visitor nothing to do. */}
+          <div className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-md sm:max-w-none">
+            <button
+              onClick={() => setShowCalculator(true)}
+              className="w-full sm:w-auto px-8 py-4 bg-gold-500 hover:bg-gold-400 text-black font-semibold rounded-full transition-all duration-300 hover:scale-[1.03] shadow-lg"
+            >
+              Get an Instant Price
+            </button>
+            <a
+              href="tel:07760534801"
+              className="w-full sm:w-auto px-8 py-4 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold rounded-full transition-all duration-300"
+            >
+              Call 07760 534801
+            </a>
+          </div>
 
         </div>
 

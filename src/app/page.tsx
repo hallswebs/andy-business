@@ -69,7 +69,7 @@ export default function Home() {
             <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3">Our Work</p>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Recent Transformations</h2>
             <p className="text-xl text-stone-400 max-w-2xl mx-auto">
-              See the stunning results of our recent projects across London and the South East.
+              See the stunning results of our recent projects across West London, Surrey and Berkshire.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-6">

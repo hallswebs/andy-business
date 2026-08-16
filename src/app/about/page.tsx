@@ -132,8 +132,8 @@ export default function AboutPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
               </div>
               <div className="absolute -top-5 -right-5 bg-charcoal-800 border border-gold-500/30 rounded-xl p-4 shadow-2xl">
-                <p className="text-gold-400 text-2xl font-bold">500+</p>
-                <p className="text-stone-400 text-xs font-medium">Projects Completed</p>
+                <p className="text-gold-400 text-2xl font-bold">10yr</p>
+                <p className="text-stone-400 text-xs font-medium">Guarantee</p>
               </div>
             </div>
           </div>
@@ -143,12 +143,11 @@ export default function AboutPage() {
       {/* Stats */}
       <section className="py-16 px-6 bg-charcoal-800 border-y border-white/10">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          <div className="grid grid-cols-3 gap-8 text-center">
             {[
-              { value: "500+", label: "Projects Completed" },
-              { value: "10+", label: "Years in Business" },
               { value: "10yr", label: "Workmanship Guarantee" },
-              { value: "£5m", label: "Public Liability Cover" },
+              { value: "Vuba", label: "Approved Resin" },
+              { value: "Fully", label: "Insured" },
             ].map((s) => (
               <div key={s.label}>
                 <p className="text-4xl md:text-5xl font-bold text-gold-400 mb-2">{s.value}</p>

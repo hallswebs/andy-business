@@ -20,7 +20,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-stone-400 leading-relaxed">
-              South England&apos;s leading resin driveway specialists. Serving London, Surrey, Berkshire, Kent, Essex &amp; Hertfordshire.
+              Resin driveway specialists serving West London, Surrey &amp; Berkshire.
             </p>
             <div className="mt-6 flex gap-4">
               <a href="https://instagram.com/hallslandscapeconstruction" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-gold-500 rounded-full flex items-center justify-center hover:bg-gold-400 transition-colors text-black">
