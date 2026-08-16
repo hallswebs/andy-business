@@ -9,27 +9,33 @@ const stats = [
   { value: "£5m", label: "Public Liability" },
 ];
 
-const reviews = [
+// Verifiable commitments — no invented customer reviews.
+// Real testimonials go back in here once Google Business Profile
+// reviews start coming through.
+const assurances = [
   {
-    name: "James & Sarah M.",
-    location: "Virginia Water",
-    text: "Absolutely outstanding work on our driveway and front garden. The transformation exceeded all expectations. Professional from start to finish, would highly recommend to anyone!",
-    rating: 5,
-    project: "50m² Resin Driveway",
+    title: "10-Year Guarantee",
+    text: "Every resin driveway we lay is guaranteed for a full decade, in writing.",
   },
   {
-    name: "Richard H.",
-    location: "Ascot",
-    text: "From our initial conversation through to the finished result, our experience was absolutely first class. The team's attention to detail is remarkable. We had our driveway and patio done - both look stunning.",
-    rating: 5,
-    project: "Driveway & Patio",
+    title: "£5m Public Liability",
+    text: "Fully insured on every job, so your property is covered from day one.",
   },
   {
-    name: "Catherine L.",
-    location: "Sunningdale",
-    text: "We've had multiple landscapers quote us, but none matched the vision and quality that The Halls team delivered. Worth every penny and then some. Our neighbours are now booking them!",
-    rating: 5,
-    project: "Full Garden Renovation",
+    title: "Genuine Vuba Resin",
+    text: "UK-manufactured resin and washed aggregate. No cheap substitutes, ever.",
+  },
+  {
+    title: "Permeable & SuDS-Friendly",
+    text: "Resin-bound surfaces drain naturally — no planning headaches over run-off.",
+  },
+  {
+    title: "Free, No-Obligation Quotes",
+    text: "We visit, measure properly, and give you a fixed price. No pressure.",
+  },
+  {
+    title: "Full Excavation Included",
+    text: "Sub-base, edging and tarmac done right — not a thin overlay on old paving.",
   },
 ];
 
@@ -101,28 +107,28 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 9. TESTIMONIALS */}
+      {/* 9. WHAT YOU GET */}
       <section className="py-24 px-6 bg-charcoal-950">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
-            <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3">Testimonials</p>
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">But Don&apos;t Take Our Word For It.</h2>
-            <p className="text-xl text-stone-400">Here&apos;s What Our Customers Say</p>
+            <p className="text-gold-400 font-semibold tracking-widest uppercase mb-3">Our Commitment</p>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">What Every Job Comes With</h2>
+            <p className="text-xl text-stone-400 max-w-2xl mx-auto">
+              No shortcuts, no surprises on the invoice, and a guarantee that outlasts the sales pitch.
+            </p>
           </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {reviews.map((review, i) => (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {assurances.map((item, i) => (
               <div key={i} className="bg-white/5 backdrop-blur-sm p-8 rounded-2xl border border-white/10 hover:border-gold-500/30 transition-colors">
-                <div className="text-gold-400 text-xl mb-4">★★★★★</div>
-                <p className="text-white/90 text-lg leading-relaxed mb-6">&ldquo;{review.text}&rdquo;</p>
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="text-white font-semibold">{review.name}</p>
-                    <p className="text-gold-400">{review.location}</p>
-                  </div>
-                  <span className="text-xs text-stone-500 bg-white/10 px-3 py-1 rounded-full">{review.project}</span>
-                </div>
+                <h3 className="text-gold-400 text-lg font-semibold mb-3">{item.title}</h3>
+                <p className="text-white/80 leading-relaxed">{item.text}</p>
               </div>
             ))}
+          </div>
+          <div className="text-center mt-12">
+            <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 bg-gold-500 hover:bg-gold-400 text-black font-semibold rounded-full transition-all duration-300">
+              Book Your Free Site Visit <span>→</span>
+            </Link>
           </div>
         </div>
       </section>

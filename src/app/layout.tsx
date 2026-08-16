@@ -110,11 +110,11 @@ const structuredData = {
         "opens": "08:00",
         "closes": "18:00"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "47"
-      },
+      // NOTE: aggregateRating deliberately omitted. Google requires review
+      // markup to reflect genuine, verifiable reviews — publishing invented
+      // ratings risks losing rich results sitewide and breaches Google Ads'
+      // misrepresentation policy. Add this back once real Google Business
+      // Profile reviews exist, using the true count and average.
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Landscaping Services",
