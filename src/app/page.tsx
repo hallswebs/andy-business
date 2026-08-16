@@ -2,11 +2,14 @@
 import Image from "next/image";
 import HeroWithCalculator from "@/components/HeroWithCalculator";
 
+// Only claims Andy has confirmed. The old "500+ Projects Completed" figure
+// was not accurate and has been removed; public liability is stated without
+// a figure. Anything added here must be true and evidenceable — these are
+// advertising claims under the CAP Code once ads start running.
 const stats = [
-  { value: "500+", label: "Projects Completed" },
-  { value: "10+", label: "Years Experience" },
   { value: "10yr", label: "Guarantee" },
-  { value: "£5m", label: "Public Liability" },
+  { value: "Vuba", label: "Approved Resin" },
+  { value: "Fully", label: "Insured" },
 ];
 
 // Verifiable commitments — no invented customer reviews.
@@ -18,8 +21,8 @@ const assurances = [
     text: "Every resin driveway we lay is guaranteed for a full decade, in writing.",
   },
   {
-    title: "£5m Public Liability",
-    text: "Fully insured on every job, so your property is covered from day one.",
+    title: "Fully Insured",
+    text: "Public liability cover on every job, so your property is protected from day one.",
   },
   {
     title: "Genuine Vuba Resin",
@@ -48,7 +51,7 @@ export default function Home() {
       {/* 2. STATS BAR */}
       <section className="bg-charcoal-800 py-8 border-y border-white/10">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid grid-cols-3 gap-6 md:gap-8">
             {stats.map((stat, i) => (
               <div key={i} className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-gold-400">{stat.value}</div>

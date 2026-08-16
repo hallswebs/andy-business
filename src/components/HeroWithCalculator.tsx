@@ -4,8 +4,34 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
-// London area pricing (per m²) - full excavation installation
-const BASE_PRICE = 100; // Average London price per m²
+// ---------------------------------------------------------------------------
+//  PRICING — Andy, these are the only numbers you need to change.
+//
+//  Set against 2026 market rates for London, Surrey and Berkshire, where
+//  installed resin-bound runs roughly £80-£135/m². These sit mid-band:
+//  competitive without looking like a corner-cutter.
+// ---------------------------------------------------------------------------
+
+// Resin-bound over a new Vuba Mac (tarmac) base — the standard installation.
+// With edging this lands at £100/m², so a 50m² drive quotes about £5,000 —
+// squarely inside the £4,000-£6,000 that London and Surrey installers are
+// quoting for that size in 2026.
+const PRICE_TARMAC_BASE = 88;
+
+// Resin-bound over a permeable concrete base. Costs more to lay, but water
+// drains through the whole build-up rather than just the surface, so it is
+// the cleaner answer on SuDS and worth the uplift.
+const PRICE_PERMEABLE_BASE = 108;
+
+// Edging, spread across the area. Installers charge roughly £25 per linear
+// metre, and a typical drive needs about half a linear metre of edge per m².
+const EDGING_PER_M2 = 12;
+
+// How wide the quoted range is either side of the calculated figure.
+const RANGE_LOW = 0.9;
+const RANGE_HIGH = 1.15;
+
+type BaseType = "tarmac" | "permeable";
 
 export default function HeroWithCalculator() {
   const [showCalculator, setShowCalculator] = useState(false);
@@ -14,6 +40,8 @@ export default function HeroWithCalculator() {
   const [useCustomArea, setUseCustomArea] = useState(false);
   const [customArea, setCustomArea] = useState<string>("");
   const [showEstimate, setShowEstimate] = useState(false);
+  const [baseType, setBaseType] = useState<BaseType>("tarmac");
+  const [wantsEdging, setWantsEdging] = useState(true);
 
   const calculateArea = (): number => {
     if (useCustomArea) {
@@ -25,9 +53,12 @@ export default function HeroWithCalculator() {
   };
 
   const area = calculateArea();
-  const totalEstimate = area * BASE_PRICE;
-  const lowEstimate = Math.round(totalEstimate * 0.85);
-  const highEstimate = Math.round(totalEstimate * 1.2);
+  const ratePerM2 =
+    (baseType === "permeable" ? PRICE_PERMEABLE_BASE : PRICE_TARMAC_BASE) +
+    (wantsEdging ? EDGING_PER_M2 : 0);
+  const totalEstimate = area * ratePerM2;
+  const lowEstimate = Math.round(totalEstimate * RANGE_LOW);
+  const highEstimate = Math.round(totalEstimate * RANGE_HIGH);
 
   const handleCalculate = () => {
     if (area > 0) {
@@ -40,6 +71,8 @@ export default function HeroWithCalculator() {
     setWidth("");
     setCustomArea("");
     setShowEstimate(false);
+    setBaseType("tarmac");
+    setWantsEdging(true);
   };
 
   const closeCalculator = () => {
@@ -203,9 +236,71 @@ export default function HeroWithCalculator() {
                   )}
                 </div>
 
+                {/* Base type */}
+                <div className="mb-5">
+                  <label className="block text-xs font-medium text-stone-400 mb-2">
+                    What would you like underneath?
+                  </label>
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      onClick={() => setBaseType("tarmac")}
+                      className={`py-3 px-3 rounded-xl text-left transition-all border ${
+                        baseType === "tarmac"
+                          ? "bg-gold-500/15 border-gold-500 text-white"
+                          : "bg-charcoal-900 border-white/15 text-stone-400 hover:border-white/30"
+                      }`}
+                    >
+                      <span className="block font-semibold text-sm">Vuba Mac</span>
+                      <span className="block text-[11px] leading-tight mt-0.5 opacity-70">Tarmac base</span>
+                    </button>
+                    <button
+                      onClick={() => setBaseType("permeable")}
+                      className={`py-3 px-3 rounded-xl text-left transition-all border ${
+                        baseType === "permeable"
+                          ? "bg-gold-500/15 border-gold-500 text-white"
+                          : "bg-charcoal-900 border-white/15 text-stone-400 hover:border-white/30"
+                      }`}
+                    >
+                      <span className="block font-semibold text-sm">Permeable Concrete</span>
+                      <span className="block text-[11px] leading-tight mt-0.5 opacity-70">Best for drainage</span>
+                    </button>
+                  </div>
+                </div>
+
+                {/* Edging */}
+                <div className="mb-5">
+                  <label className="block text-xs font-medium text-stone-400 mb-2">
+                    Would you like edging?
+                  </label>
+                  <div className="grid grid-cols-2 gap-2">
+                    <button
+                      onClick={() => setWantsEdging(true)}
+                      className={`py-3 rounded-xl font-semibold text-sm transition-all border ${
+                        wantsEdging
+                          ? "bg-gold-500/15 border-gold-500 text-white"
+                          : "bg-charcoal-900 border-white/15 text-stone-400 hover:border-white/30"
+                      }`}
+                    >
+                      Yes, please
+                    </button>
+                    <button
+                      onClick={() => setWantsEdging(false)}
+                      className={`py-3 rounded-xl font-semibold text-sm transition-all border ${
+                        !wantsEdging
+                          ? "bg-gold-500/15 border-gold-500 text-white"
+                          : "bg-charcoal-900 border-white/15 text-stone-400 hover:border-white/30"
+                      }`}
+                    >
+                      No thanks
+                    </button>
+                  </div>
+                </div>
+
                 {/* What's Included */}
                 <div className="bg-charcoal-900/50 rounded-xl p-3 mb-5 text-xs text-stone-400 text-center">
-                  <span className="font-semibold text-white">Includes:</span> Full excavation, sub-base, tarmac, edging, Vuba resin & 10yr guarantee
+                  <span className="font-semibold text-white">Includes:</span> Full excavation, sub-base,{" "}
+                  {baseType === "permeable" ? "permeable concrete" : "Vuba Mac tarmac"}
+                  {wantsEdging ? ", edging" : ""}, Vuba resin &amp; 10yr guarantee
                 </div>
 
                 {/* Calculate Button */}
@@ -231,9 +326,17 @@ export default function HeroWithCalculator() {
                   <div className="text-3xl md:text-4xl font-bold mb-2">
                     £{lowEstimate.toLocaleString()} - £{highEstimate.toLocaleString()}
                   </div>
-                  <p className="text-stone-400 text-sm mb-4">Based on {area.toFixed(1)} m² at London prices</p>
+                  <p className="text-stone-400 text-sm mb-4">
+                    {area.toFixed(1)} m² on a{" "}
+                    {baseType === "permeable" ? "permeable concrete" : "Vuba Mac tarmac"} base
+                    {wantsEdging ? ", with edging" : ", no edging"}
+                  </p>
                   <div className="bg-white/10 rounded-lg p-3 text-xs">
-                    <p className="text-stone-300">Full installation includes: excavation, sub-base, tarmac, edging, Vuba resin & 10yr guarantee</p>
+                    <p className="text-stone-300">
+                      Includes excavation, sub-base,{" "}
+                      {baseType === "permeable" ? "permeable concrete" : "Vuba Mac tarmac"}
+                      {wantsEdging ? ", edging" : ""}, Vuba resin and our 10-year guarantee.
+                    </p>
                   </div>
                 </div>
 
