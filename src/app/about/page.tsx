@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Our Story | Halls Landscape Construction",
-  description: "Meet Andrew Hall — former British Airways Aircraft Maintenance Engineer turned master landscaper. Precision-led landscaping across London and the South East.",
+  description: "Meet Andrew Hall — former British Airways Aircraft Maintenance Engineer turned landscaper. Precision-led landscaping across West London, Surrey and Berkshire.",
 };
 
 export default function AboutPage() {

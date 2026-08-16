@@ -2,75 +2,50 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resin Driveways London & South England | Areas We Cover",
-  description: "South England's leading resin driveway specialists. Serving London, Surrey, Berkshire, Kent, Essex, Hertfordshire and all surrounding areas. Free quotes available.",
+  title: "Areas We Cover | Resin Driveways in West London, Surrey & Berkshire",
+  description: "Resin driveway specialists covering West London, Surrey and Berkshire. From Ealing and Richmond to Windsor, Ascot, Weybridge and Bracknell. Free no-obligation quotes.",
 };
 
+// Every slug below has a real page in src/app/areas/[area]/page.tsx.
+// Do not add a town here without building its page too - a link to a
+// missing area returns a 404, which wastes ad clicks and hurts ranking.
 const regions = [
   {
-    region: "London",
+    region: "West London",
     areas: [
-      { name: "Central London", slug: "central-london", description: "Westminster, Kensington, Chelsea, Mayfair, and the City. Premium resin solutions for prestige properties.", highlight: "Premium Properties" },
-      { name: "South West London", slug: "south-west-london", description: "Richmond, Kingston, Wimbledon, Putney, Wandsworth, and Fulham. Beautiful riverside and suburban homes.", highlight: "Riverside & Suburban" },
-      { name: "North London", slug: "north-london", description: "Hampstead, Highgate, Barnet, Finchley, and Muswell Hill. Character properties with stunning gardens.", highlight: "Character Gardens" },
-      { name: "South East London", slug: "south-east-london", description: "Greenwich, Blackheath, Dulwich, Bromley, and Lewisham. Victorian and Edwardian properties.", highlight: "Period Homes" },
-      { name: "West London", slug: "west-london", description: "Ealing, Chiswick, Hounslow, Brentford, and Acton. Family homes with generous driveways.", highlight: "Family Homes" },
-      { name: "East London", slug: "east-london", description: "Stratford, Canary Wharf, Walthamstow, and Ilford. Modern developments and traditional properties.", highlight: "Modern & Traditional" },
+      { name: "Ealing", slug: "ealing", description: "Victorian and Edwardian frontages across W5 and W13, where a smart drive lifts the whole street.", highlight: "Period Frontages" },
+      { name: "Chiswick", slug: "chiswick", description: "Handsome period terraces and riverside streets, much of it within conservation areas.", highlight: "Conservation Areas" },
+      { name: "Richmond", slug: "richmond", description: "Georgian houses and riverside homes where surfacing has to match the quality behind it.", highlight: "Riverside & Georgian" },
+      { name: "Twickenham", slug: "twickenham", description: "Family homes needing two cars off the road, with permeable surfacing required.", highlight: "Family Driveways" },
+      { name: "Hounslow", slug: "hounslow", description: "Interwar semis and post-war family homes with driveways ready for renewal.", highlight: "Practical Renewals" },
+      { name: "Uxbridge", slug: "uxbridge", description: "Generous frontages across Hillingdon, Ickenham and Denham where seamless resin excels.", highlight: "Large Frontages" },
     ],
   },
   {
     region: "Surrey",
     areas: [
-      { name: "Guildford", slug: "guildford", description: "The county town of Surrey with beautiful period properties and modern executive homes.", highlight: "County Town" },
-      { name: "Woking", slug: "woking", description: "Excellent transport links and a mix of contemporary and traditional properties.", highlight: "Commuter Town" },
-      { name: "Esher & Cobham", slug: "esher-cobham", description: "Some of Surrey's most prestigious addresses. Large estates and executive properties.", highlight: "Prestigious Estates" },
-      { name: "Epsom & Ewell", slug: "epsom", description: "Famous for the Derby and featuring beautiful family homes with generous driveways.", highlight: "Family Properties" },
-      { name: "Reigate & Redhill", slug: "reigate", description: "Charming market town properties and modern developments with great transport links.", highlight: "Market Town" },
-      { name: "Weybridge", slug: "weybridge", description: "Exclusive riverside properties and prestigious estates. St George's Hill area.", highlight: "Exclusive Estates" },
+      { name: "Virginia Water", slug: "virginia-water", description: "Including the Wentworth Estate. Among the most sought-after addresses in Surrey.", highlight: "Wentworth Estate" },
+      { name: "Weybridge", slug: "weybridge", description: "St George's Hill and beyond. Sweeping estate approaches rather than parking spaces.", highlight: "Estate Approaches" },
+      { name: "Esher & Cobham", slug: "esher", description: "Surrey's most prestigious postcodes, with substantial homes set well back.", highlight: "Prestigious" },
+      { name: "Woking", slug: "woking", description: "Victorian and Edwardian housing alongside newer estates, each needing a different approach.", highlight: "Mixed Housing" },
+      { name: "Egham & Thorpe", slug: "egham", description: "Minutes from our Windsor base, so surveys and snagging happen quickly.", highlight: "On Our Doorstep" },
+      { name: "Staines-upon-Thames", slug: "staines", description: "Flood-zone territory, where permeable construction genuinely matters.", highlight: "Flood-Aware" },
+      { name: "Englefield Green", slug: "englefield-green", description: "Village character on the edge of Windsor Great Park, popular with young families.", highlight: "Family Gardens" },
     ],
   },
   {
     region: "Berkshire",
     areas: [
-      { name: "Windsor & Eton", slug: "windsor", description: "Our original home base. From Windsor Castle's environs to historic Eton properties.", highlight: "Primary Area" },
-      { name: "Ascot & Sunningdale", slug: "ascot", description: "Home to Royal Ascot and Sunningdale Golf Club. Prestigious large estates.", highlight: "Racecourse Area" },
-      { name: "Virginia Water", slug: "virginia-water", description: "Including the world-famous Wentworth Estate. Elite properties with extensive grounds.", highlight: "Wentworth Estate" },
-      { name: "Reading", slug: "reading", description: "Berkshire's largest town with excellent mix of modern and period properties.", highlight: "County Town" },
-      { name: "Maidenhead", slug: "maidenhead", description: "Beautiful Thames-side properties and excellent commuter homes.", highlight: "Thames-side" },
-      { name: "Bracknell", slug: "bracknell", description: "Modern developments and established residential areas with great access.", highlight: "Modern Living" },
-    ],
-  },
-  {
-    region: "Kent",
-    areas: [
-      { name: "Sevenoaks", slug: "sevenoaks", description: "One of the most affluent areas in Kent with stunning countryside properties.", highlight: "Affluent Area" },
-      { name: "Tunbridge Wells", slug: "tunbridge-wells", description: "Historic spa town with beautiful Georgian and Victorian properties.", highlight: "Spa Town" },
-      { name: "Bromley", slug: "bromley", description: "Greater London borough with excellent mix of period and modern homes.", highlight: "London Borough" },
-      { name: "Canterbury", slug: "canterbury", description: "Historic cathedral city with character properties throughout.", highlight: "Cathedral City" },
-      { name: "Maidstone", slug: "maidstone", description: "County town of Kent with excellent transport links and diverse properties.", highlight: "County Town" },
-      { name: "Rochester & Chatham", slug: "rochester", description: "Historic Medway towns with riverside properties and period homes.", highlight: "Medway Area" },
-    ],
-  },
-  {
-    region: "Essex",
-    areas: [
-      { name: "Brentwood", slug: "brentwood", description: "Affluent commuter town with executive homes and excellent transport links.", highlight: "Executive Homes" },
-      { name: "Chelmsford", slug: "chelmsford", description: "Essex's only city with cathedral quarter and modern developments.", highlight: "City Living" },
-      { name: "Epping", slug: "epping", description: "Edge of Epping Forest with beautiful properties and great London access.", highlight: "Forest Edge" },
-      { name: "Loughton & Chigwell", slug: "loughton", description: "Prestigious Essex addresses with large properties and extensive grounds.", highlight: "Prestigious" },
-      { name: "Southend-on-Sea", slug: "southend", description: "Coastal properties and seaside living with diverse housing stock.", highlight: "Coastal" },
-      { name: "Colchester", slug: "colchester", description: "Britain's oldest recorded town with historic properties and new developments.", highlight: "Historic Town" },
-    ],
-  },
-  {
-    region: "Hertfordshire",
-    areas: [
-      { name: "St Albans", slug: "st-albans", description: "Historic cathedral city with Roman heritage and beautiful period homes.", highlight: "Cathedral City" },
-      { name: "Watford", slug: "watford", description: "Major town with excellent transport links and diverse property types.", highlight: "Major Town" },
-      { name: "Hertford", slug: "hertford", description: "County town with market town charm and beautiful riverside properties.", highlight: "County Town" },
-      { name: "Harpenden", slug: "harpenden", description: "One of England's most affluent towns with stunning family homes.", highlight: "Affluent Town" },
-      { name: "Welwyn Garden City", slug: "welwyn", description: "Planned garden city with tree-lined avenues and family properties.", highlight: "Garden City" },
-      { name: "Potters Bar", slug: "potters-bar", description: "Edge of London with excellent commuter links and family homes.", highlight: "London Edge" },
+      { name: "Windsor", slug: "windsor", description: "Our home base. From townhouses near the Castle to family homes in Old Windsor.", highlight: "Home Base" },
+      { name: "Ascot", slug: "ascot", description: "Prestigious estates near the racecourse, with grounds that demand a matching standard.", highlight: "Racecourse Area" },
+      { name: "Sunningdale", slug: "sunningdale", description: "Tree-lined avenues and golf course properties on generous established plots.", highlight: "Golf Community" },
+      { name: "Maidenhead", slug: "maidenhead", description: "Riverside properties from Ray Mill Island to Boulters Lock.", highlight: "Thames-side" },
+      { name: "Slough & Langley", slug: "slough", description: "Straightforward family driveways on our doorstep, often suitable for an overlay.", highlight: "Well Priced" },
+      { name: "Bracknell", slug: "bracknell", description: "Modern estates where twenty-year-old block paving has weeded and sunk.", highlight: "Modern Estates" },
+      { name: "Eton", slug: "eton", description: "Conservation-area properties needing heritage-sensitive materials and detailing.", highlight: "Heritage" },
+      { name: "Bray", slug: "bray", description: "Thames-side village plots with flood-resilient requirements and river views.", highlight: "Riverside Village" },
+      { name: "Datchet", slug: "datchet", description: "Village cottages through to substantial Thames-side homes with river frontage.", highlight: "Village Character" },
+      { name: "Holyport", slug: "holyport", description: "Equestrian properties and country houses around the village green.", highlight: "Equestrian" },
     ],
   },
 ];
@@ -81,12 +56,12 @@ export default function AreasPage() {
       {/* Hero Section */}
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-charcoal-800 to-black">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-gold-400 font-semibold tracking-widest uppercase mb-4">Covering The South of England</p>
+          <p className="text-gold-400 font-semibold tracking-widest uppercase mb-4">Where We Work</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Resin Driveways Across London & The South
+            West London, Surrey &amp; Berkshire
           </h1>
           <p className="text-xl text-stone-300 leading-relaxed">
-            South England&apos;s leading resin driveway specialists. Serving London, Surrey, Berkshire, Kent, Essex, Hertfordshire and all surrounding areas.
+            Resin driveway specialists working out of Windsor, covering West London, Surrey and Berkshire. If your town is listed below, we cover you.
           </p>
         </div>
       </section>
@@ -95,11 +70,11 @@ export default function AreasPage() {
       <section className="py-12 px-6 bg-charcoal-800 border-y border-white/10">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           <div>
-            <div className="text-4xl font-bold text-gold-400">6</div>
+            <div className="text-4xl font-bold text-gold-400">3</div>
             <div className="text-stone-400">Counties Covered</div>
           </div>
           <div>
-            <div className="text-4xl font-bold text-gold-400">36+</div>
+            <div className="text-4xl font-bold text-gold-400">{regions.reduce((n, r) => n + r.areas.length, 0)}</div>
             <div className="text-stone-400">Areas Served</div>
           </div>
           <div>

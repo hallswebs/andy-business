@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Premium Fencing London & South England | Halls Landscape Construction",
+  title: "Premium Fencing in West London, Surrey & Berkshire | Halls Landscape Construction",
   description: "Expert fencing installation across London and the South of England. Premium timber, cedar, oak and composite fencing solutions. Free quotes available.",
 };
 

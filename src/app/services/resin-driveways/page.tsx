@@ -2,8 +2,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Resin Driveways London | Vuba Approved Installers | South England Specialists",
-  description: "South England's premier resin driveway specialists. Approved Vuba installers serving London, Surrey, Berkshire, Kent, Essex & Hertfordshire. UV stable, SuDS compliant, 10-year guarantee. Free quotes.",
+  title: "Resin Driveways | Vuba Approved Installers | West London, Surrey & Berkshire",
+  description: "Approved Vuba resin driveway installers covering West London, Surrey and Berkshire. UV stable, SuDS compliant, 10-year guarantee. Free no-obligation quotes.",
 };
 
 export default function ResinDrivewaysPage() {
@@ -13,7 +13,7 @@ export default function ResinDrivewaysPage() {
       <section className="relative py-24 px-6 bg-gradient-to-br from-black via-charcoal-800 to-black">
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-block px-4 py-2 bg-gold-500/20 border border-gold-500/50 rounded-full mb-6">
-            <span className="text-gold-400 font-semibold text-sm">✓ South England&apos;s Leading Resin Specialists</span>
+            <span className="text-gold-400 font-semibold text-sm">✓ Vuba Approved Resin Installers</span>
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
             Resin Bound Driveways

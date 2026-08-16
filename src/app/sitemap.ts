@@ -21,16 +21,32 @@ const pages: Array<{ path: string; priority: number }> = [
 // Only the areas that actually have a page built for them.
 // Adding a slug here without building the page would point Google at a 404.
 const areas = [
+  // West London
+  "ealing",
+  "chiswick",
+  "richmond",
+  "twickenham",
+  "hounslow",
+  "uxbridge",
+  // Surrey
+  "virginia-water",
+  "weybridge",
+  "esher",
+  "woking",
+  "egham",
+  "staines",
+  "englefield-green",
+  // Berkshire
   "windsor",
   "ascot",
   "sunningdale",
-  "virginia-water",
+  "maidenhead",
+  "slough",
+  "bracknell",
   "eton",
   "bray",
-  "englefield-green",
   "datchet",
   "holyport",
-  "maidenhead",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
